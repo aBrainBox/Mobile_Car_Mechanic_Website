@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT COMMAND | CAR COMMAND</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .contact-portal {
+            background: var(--card-bg);
+            border-radius: 40px;
+            overflow: hidden;
+            box-shadow: var(--shadow-premium);
+            border: 1px solid var(--border-color);
+        }
+        .form-panel {
+            padding: 80px;
+        }
+        .info-panel {
+            background: var(--primary);
+            color: #FFF;
+            padding: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .activation-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 24px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .activation-card:hover {
+            background: var(--accent);
+            transform: scale(1.02);
+            border-color: transparent;
+        }
+        .activation-card:hover * { color: #FFF !important; }
+        
+        .map-section {
+            margin-top: 120px;
+            height: 600px;
+            overflow: hidden;
+            transition: 0.5s all ease;
+        }
+        
+        @media (max-width: 991px) {
+            .form-panel, .info-panel { padding: 40px; }
+            .map-section { height: 400px; border-radius: 30px; margin-top: 60px; }
+        }
+    </style>
+</head>
+<body class="bg-color">
+
+    <div class="cursor-blob d-none d-xxl-block"></div>
+
+    <!-- Fixed Top Navbar -->
+    <nav class="navbar navbar-expand-xl">
+        <div class="container-fluid px-4 px-md-5">
+            <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Home
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2">
+                            <li><a class="dropdown-item rounded-3 mb-1" href="index.html"><i class="bi bi-house-door me-2 text-accent"></i>Home 1</a></li>
+                            <li><a class="dropdown-item rounded-3" href="home-2.html"><i class="bi bi-display me-2 text-accent"></i>Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 gap-lg-3">
+                    <a href="dashboard.html" class="nav-link p-0 d-flex align-items-center" title="Dashboard"><i class="bi bi-speedometer2 h4 mb-0"></i></a>
+                    <div class="theme-toggle"><i class="bi bi-moon-stars-fill"></i></div>
+                    <a href="login.html" class="btn btn-outline-dark px-4 py-2 d-none d-sm-inline-block">Login</a>
+                    <a href="booking.html" class="btn btn-accent px-4 py-2">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Offcanvas -->
+    <div class="offcanvas offcanvas-end rounded-start-4 shadow-lg border-0 bg-card" tabindex="-1" id="offcanvasNav">
+        <div class="offcanvas-header p-4 position-relative d-flex justify-content-center border-bottom border-secondary border-opacity-10">
+            <h5 class="offcanvas-title navbar-brand m-0">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </h5>
+            <button type="button" class="btn-close position-absolute end-0 me-4" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-4">
+            <ul class="navbar-nav gap-2">
+                <li class="nav-item">
+                    <a class="nav-link fw-bold text-accent d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#homeSubmenuMobile" role="button" aria-expanded="false" href="javascript:void(0)">
+                        HOME <i class="bi bi-chevron-down small"></i>
+                    </a>
+                    <div class="collapse" id="homeSubmenuMobile">
+                        <ul class="list-unstyled ps-3 mt-2">
+                            <li><a class="nav-link py-1 active" href="index.html">Home 1</a></li>
+                            <li><a class="nav-link py-1" href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mt-auto pt-4 border-top">
+                <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+                    <a href="dashboard.html" class="btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-speedometer2 fs-5"></i>
+                    </a>
+                    <div class="theme-toggle btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-moon-stars-fill fs-5"></i>
+                    </div>
+                </div>
+                <div class="d-flex flex-column gap-3">
+                    <a href="login.html" class="btn btn-outline-dark w-100 py-3 rounded-4">Login</a>
+                    <a href="booking.html" class="btn btn-accent w-100 py-3 rounded-4 fw-bold">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Command Center -->
+    <main class="py-100">
+        <div class="container">
+            <div class="text-center mb-120 reveal-up active">
+                <h1 class="display-1 fw-800 mb-4 ls-tight">Direct <span class="text-accent underline">Activation</span> Center</h1>
+                <p class="body-large text-muted mx-auto" style="max-width: 700px;">Direct access portals for mission-critical repair authorizations. The command dispatch hub is active 24/7 for mobile deployment.</p>
+            </div>
+
+            <div class="contact-portal reveal-up active">
+                <div class="row g-0">
+                    <!-- Form Panel -->
+                    <div class="col-lg-7">
+                        <div class="form-panel">
+                            <h2 class="h1 fw-800 mb-5">Transmit Directive</h2>
+                            <form>
+                                <div class="row g-4">
+                                    <div class="col-12">
+                                        <div class="mb-3">
+                                            <label class="small fw-800 mb-2">OPERATOR NAME</label>
+                                            <input type="text" class="form-control bg-white border border-secondary border-opacity-10 p-3 rounded-3 shadow-none" placeholder="Identify yourself">
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="mb-3">
+                                            <label class="small fw-800 mb-2">COMM LINK (EMAIL)</label>
+                                            <input type="email" class="form-control bg-white border border-secondary border-opacity-10 p-3 rounded-3 shadow-none" placeholder="Secure email address">
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="mb-3">
+                                            <label class="small fw-800 mb-2">MISSION TYPE</label>
+                                            <select class="form-select bg-white border border-secondary border-opacity-10 p-3 rounded-3 shadow-none">
+                                                <option selected>Emergency Activation</option>
+                                                <option>Technical Inquiry</option>
+                                                <option>Commercial Fleet Partnership</option>
+                                                <option>Warranty Verification</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="mb-4">
+                                            <label class="small fw-800 mb-2">DETAILED REPORT</label>
+                                            <textarea class="form-control bg-white border border-secondary border-opacity-10 p-4 rounded-4 shadow-none" rows="6" placeholder="Provide full technical narrative..."></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button class="btn btn-accent w-auto mx-auto d-block px-5 py-2 py-md-4 rounded-pill fw-800 small mb-0 shadow-lg">TRANSMIT TO COMMAND</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <!-- Info Panel -->
+                    <div class="col-lg-5">
+                        <div class="info-panel h-100">
+                            <h2 class="h2 fw-800 mb-5">Activation Details</h2>
+                            
+                            <div class="d-flex flex-column gap-4">
+                                <a href="tel:1-800-CAR-CMD" class="activation-card text-decoration-none d-flex align-items-center gap-4">
+                                    <div class="bg-accent p-3 rounded-4 h3 mb-0 text-white"><i class="bi bi-headset"></i></div>
+                                    <div>
+                                        <h6 class="fw-bold text-white mb-0 opacity-50 small">HQ VOICE LINE</h6>
+                                        <p class="h4 fw-bold text-white mb-0 mt-1">1-800-CAR-CMD</p>
+                                    </div>
+                                </a>
+
+                                <a href="mailto:missions@carcommand.net" class="activation-card text-decoration-none d-flex align-items-center gap-4">
+                                    <div class="bg-white bg-opacity-10 p-3 rounded-4 h3 mb-0 text-accent"><i class="bi bi-shield-check"></i></div>
+                                    <div class="overflow-hidden">
+                                        <h6 class="fw-bold text-white mb-0 opacity-50 small">MISSION BRIEFINGS</h6>
+                                        <p class="h5 fw-bold text-white mb-0 mt-1 text-break">missions@carcommand.net</p>
+                                    </div>
+                                </a>
+ 
+                                <div class="activation-card d-flex align-items-center gap-4">
+                                    <div class="bg-white bg-opacity-10 p-3 rounded-4 h3 mb-0 text-accent"><i class="bi bi-geo-alt"></i></div>
+                                    <div class="overflow-hidden">
+                                        <h6 class="fw-bold text-white mb-0 opacity-50 small">STRATEGIC HUB</h6>
+                                        <p class="h6 fw-bold text-white mb-0 mt-1 text-break">Innovation District, Austin, TX 78701</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-80 pt-5 border-top border-white border-opacity-10">
+                                <h6 class="fw-bold text-accent mb-3 ls-wide">OPERATIONAL STATUS</h6>
+                                <div class="d-flex align-items-center gap-3">
+                                    <span class="d-inline-block bg-success rounded-circle" style="width: 12px; height: 12px; box-shadow: 0 0 15px var(--secondary);"></span>
+                                    <p class="mb-0 fw-bold opacity-75">COMMAND HUB ACTIVE (24/7)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: The Response Protocol (NEW) -->
+            <div class="py-100 text-center">
+                <h2 class="display-5 fw-800 mb-80 reveal-up">Tactical <span class="text-accent">Response Protocol</span></h2>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-lg-3 col-12 reveal-up">
+                        <div class="p-5 bg-card shadow-sm rounded-40 border border-secondary border-opacity-10 h-100 position-relative">
+                            <div class="h3 fw-800 text-accent opacity-25 position-absolute top-0 end-0 p-4">01</div>
+                            <i class="bi bi-send-check display-5 text-accent mb-4 d-block protocol-icon-animate"></i>
+                            <h5 class="fw-bold mb-3">Directive Issued</h5>
+                            <p class="small text-muted mb-0">Your request hits our central command dispatch instantly via secure link.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-12 reveal-up delay-1">
+                        <div class="p-5 bg-card shadow-sm rounded-40 border border-secondary border-opacity-10 h-100 position-relative">
+                            <div class="h3 fw-800 text-accent opacity-25 position-absolute top-0 end-0 p-4">02</div>
+                            <i class="bi bi-person-check display-5 text-accent mb-4 d-block protocol-icon-animate"></i>
+                            <h5 class="fw-bold mb-3">Operative Auth</h5>
+                            <p class="small text-muted mb-0">Nearest elite system mechanic is authorized and briefed on your mission.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-12 reveal-up delay-2">
+                        <div class="p-5 bg-card shadow-sm rounded-40 border border-secondary border-opacity-10 h-100 position-relative">
+                            <div class="h3 fw-800 text-accent opacity-25 position-absolute top-0 end-0 p-4">03</div>
+                            <i class="bi bi-truck-flatbed display-5 text-accent mb-4 d-block protocol-icon-animate"></i>
+                            <h5 class="fw-bold mb-3">Unit Deployment</h5>
+                            <p class="small text-muted mb-0">A fully equipped Mobile Lab moves to your GPS coordinates in real-time.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-12 reveal-up delay-3">
+                        <div class="p-5 bg-card shadow-sm rounded-40 border border-secondary border-opacity-10 h-100 position-relative">
+                            <div class="h3 fw-800 text-accent opacity-25 position-absolute top-0 end-0 p-4">04</div>
+                            <i class="bi bi-shield-check display-5 text-accent mb-4 d-block protocol-icon-animate"></i>
+                            <h5 class="fw-bold mb-3">Mission Secured</h5>
+                            <p class="small text-muted mb-0">On-site repair completed with full diagnostic verification and report.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- Full Width Strategic Map -->
+    <div class="map-section section-reveal active mt-0">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110204.746372228!2d-97.850502!3d30.284918!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b599a3366c09%3A0x95f990a600797fe2!2sAustin%2C%20TX!5e0!3m2!1sen!2sus!4v1711000000000!5m2!1sen!2sus" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pt-80 border-top border-light">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4 mb-80">
+                <div class="col-lg-3 col-12 text-center text-md-start">
+                    <a class="navbar-brand text-white footer-logo mb-16 d-flex align-items-center gap-3 justify-content-center justify-content-center justify-content-md-start" href="index.html">
+                        <i class="bi bi-gear-wide-connected brand-icon"></i>
+                        <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+                    </a>
+                    <p class="opacity-75">Revolutionizing car repair by bringing the garage to you. Professional service anywhere, anytime.</p>
+                </div>
+                <div class="col-lg-2 col-12 offset-lg-1">
+                    <h5 class="footer-heading">Hub Links</h5>
+                    <ul class="nav flex-column gap-2">
+                        <li><a href="index.html" class="text-muted text-decoration-none small">Base Ops (Home)</a></li>
+                        <li><a href="services.html" class="text-muted text-decoration-none small">Service Nodes</a></li>
+                        <li><a href="about.html" class="text-muted text-decoration-none small">The Mission</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none small">Activation Hub</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-12">
+                    <h5 class="footer-heading">Our Services</h5>
+                    <ul class="nav flex-column gap-2">
+                        <li><a href="#" class="text-muted text-decoration-none small">Performance Tuning</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Battery Recovery</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Surgical Braking</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">ECU Diagnostics</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-12">
+                    <h5 class="footer-heading text-accent">Dispatch Center</h5>
+                    <p class="small opacity-50">Austin Tactical Hub<br>Innovation District Sector 7</p>
+                    <p class="h6 fw-bold mb-0">1-800-CAR-CMD</p>
+                </div>
+            </div>
+            <hr class="opacity-10 my-48">
+            <div class="text-center pb-4">
+                <p class="opacity-25 small mb-0">&copy; 2026 CAR COMMAND DIRECTIVE. ALL OPERATIVES ACTIVATED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

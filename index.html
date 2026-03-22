@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAR COMMAND | Elite Mobile Automotive Solutions</title>
+    <meta name="description"
+        content="Experience the future of car care with CAR COMMAND. Professional mobile mechanics and real-time tracking delivered to your door.">
+
+    <!-- Bootstrap 5 & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Floating Cursor Backdrop -->
+    <div class="cursor-blob d-none d-xxl-block"></div>
+
+    <!-- Fixed Top Navbar -->
+    <nav class="navbar navbar-expand-xl">
+        <div class="container-fluid px-4 px-md-5">
+            <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Home
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2">
+                            <li><a class="dropdown-item rounded-3 mb-1" href="index.html"><i
+                                        class="bi bi-house-door me-2"></i>Home 1</a></li>
+                            <li><a class="dropdown-item rounded-3" href="home-2.html"><i
+                                        class="bi bi-display me-2"></i>Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 gap-lg-3">
+                    <a href="dashboard.html" class="nav-link p-0 d-flex align-items-center" title="Dashboard"><i
+                            class="bi bi-speedometer2 h4 mb-0"></i></a>
+                    <div class="theme-toggle"><i class="bi bi-moon-stars-fill"></i></div>
+                    <a href="login.html" class="btn btn-outline-dark px-4 py-2 d-none d-sm-inline-block">Login</a>
+                    <a href="booking.html" class="btn btn-accent px-4 py-2">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Offcanvas -->
+    <div class="offcanvas offcanvas-end rounded-start-4 shadow-lg border-0 bg-card" tabindex="-1" id="offcanvasNav">
+        <div
+            class="offcanvas-header p-4 position-relative d-flex justify-content-center border-bottom border-secondary border-opacity-10">
+            <h5 class="offcanvas-title navbar-brand m-0">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </h5>
+            <button type="button" class="btn-close position-absolute end-0 me-4" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-4">
+            <ul class="navbar-nav gap-2">
+                <li class="nav-item">
+                    <a class="nav-link fw-bold text-accent d-flex justify-content-between align-items-center"
+                        data-bs-toggle="collapse" data-bs-target="#homeSubmenuMobile" role="button"
+                        aria-expanded="false" href="javascript:void(0)">
+                        HOME <i class="bi bi-chevron-down small"></i>
+                    </a>
+                    <div class="collapse" id="homeSubmenuMobile">
+                        <ul class="list-unstyled ps-3 mt-2">
+                            <li><a class="nav-link py-1 active" href="index.html">Home 1</a></li>
+                            <li><a class="nav-link py-1" href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mt-auto pt-4 border-top">
+                <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+                    <a href="dashboard.html"
+                        class="btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-speedometer2 fs-5"></i>
+                    </a>
+                    <div
+                        class="theme-toggle btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-moon-stars-fill fs-5"></i>
+                    </div>
+                </div>
+                <div class="d-flex flex-column gap-3">
+                    <a href="login.html" class="btn btn-outline-dark w-100 py-3 rounded-4">Login</a>
+                    <a href="booking.html" class="btn btn-accent w-100 py-3 rounded-4 fw-bold">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kinetic Shift Immersive Hero -->
+    <section class="kinetic-hero position-relative overflow-hidden d-flex align-items-center py-5">
+        <!-- Technical Backdrop -->
+        <div class="k-hero-backdrop"></div>
+        <div class="k-floating-mesh"></div>
+
+        <div class="container position-relative z-10">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal-left active">
+                    <div class="k-hero-content pe-lg-5">
+                        <div class="k-tag mb-4">
+                            <span class="pulse-dot"></span>
+                            PROTOCOL_DEPLOYED: MOBILE_ONE
+                        </div>
+                        <div class="hero-reveal-unified">
+                            <!-- Technical SVG Wheel (100% Transparent) -->
+                            <svg class="scrolling-tire-single" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="48" fill="#1A1A1A" stroke="#000" stroke-width="1" />
+                                <circle cx="50" cy="50" r="42" fill="none" stroke="#333" stroke-width="4"
+                                    stroke-dasharray="1 2" />
+                                <circle cx="50" cy="50" r="35" fill="#444" stroke="#222" stroke-width="1" />
+                                <g stroke="#CCC" stroke-width="3" stroke-linecap="round">
+                                    <path d="M50 18 L50 35 M50 65 L50 82 M18 50 L35 50 M65 50 L82 50" />
+                                    <path d="M28 28 L40 40 M60 60 L72 72 M28 72 L40 60 M60 40 L72 28" />
+                                </g>
+                                <path d="M68 32 A25 25 0 0 1 78 50" fill="none" stroke="#FF4D4D" stroke-width="6"
+                                    stroke-linecap="round" />
+                                <circle cx="50" cy="50" r="12" fill="#222" stroke="#444" stroke-width="1" />
+                                <circle cx="50" cy="50" r="5" fill="#FF4D4D" />
+                            </svg>
+                            <div class="hero-reveal-line">
+                                <h1 class="display-3 fw-800 mb-0 ls-tight text-reveal-mask-single line-1-text">THE
+                                    FUTURE OF</h1>
+                            </div>
+                            <div class="hero-reveal-line">
+                                <h1
+                                    class="display-3 fw-800 mb-0 ls-tight text-accent underline-shift text-reveal-mask-single line-2-text">
+                                    MECHANICAL</h1>
+                            </div>
+                            <div class="hero-reveal-line">
+                                <h1 class="display-3 fw-800 mb-0 ls-tight text-reveal-mask-single line-3-text">
+                                    EXCELLENCE.</h1>
+                            </div>
+                        </div>
+                        <p class="body-large opacity-75 mb-48 pe-lg-4">Elite mobile diagnostics and surgical precision
+                            repairs. We don't just fix cars—we restore peak performance at your exact coordinates.</p>
+
+                        <div class="d-flex flex-wrap gap-4 align-items-center">
+                            <a href="booking.html"
+                                class="btn btn-accent btn-kinetic px-4 px-md-5 py-3 shadow-xl d-inline-flex align-items-center justify-content-center gap-3">
+                                <span class="small fw-bold text-uppercase">SCHEDULE MISSION</span>
+                                <i class="bi bi-arrow-right-short fs-4 lh-1"></i>
+                            </a>
+                            <div class="k-hero-stat d-flex align-items-center gap-3">
+                                <div class="bg-card shadow-sm border border-accent border-opacity-10 p-2 rounded-3 text-accent d-flex align-items-center justify-content-center"
+                                    style="width: 44px; height: 44px;">
+                                    <i class="bi bi-geo-alt-fill fs-5"></i>
+                                </div>
+                                <div class="lh-1">
+                                    <div class="fw-bold small mb-1">AUSTIN, TX</div>
+                                    <div class="small opacity-50">Active Hub</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-12 mt-5 mt-lg-0">
+                    <!-- 3-Unique Panel Kinetic Assembly (Responsive) -->
+                    <div class="k-image-assembly d-flex gap-2 gap-md-4 justify-content-center">
+                        <div class="k-panel k-panel-1">
+                            <img src="assets/images/luxury_service.png" alt="Detail 1">
+                        </div>
+                        <div class="k-panel k-panel-2">
+                            <img src="assets/images/tuning-lab.png" alt="Detail 2">
+                        </div>
+                        <div class="k-panel k-panel-3">
+                            <img src="assets/images/home_service.png" alt="Detail 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Data Pointers -->
+        <div class="k-pointer pointer-1 d-none d-xl-flex">
+            <div class="pulse-glow"></div>
+            <div class="pointer-label">UNIT_SYNC_OK</div>
+        </div>
+        <div class="k-pointer pointer-2 d-none d-xl-flex">
+            <div class="pulse-glow"></div>
+            <div class="pointer-label">DIAGNOSTIC_READY</div>
+        </div>
+    </section>
+
+    <!-- Bento Services Section -->
+    <section class="pt-64 pb-120">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4">
+                <!-- Large Bento Item -->
+                <div class="col-lg-8">
+                    <div class="bento-card reveal-up">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <div>
+                                <h2 class="h1 fw-bold mb-2">Engine <span class="text-accent">Precision</span></h2>
+                                <p class="text-muted">Total overhauls and computerized diagnostics for high-performance
+                                    units.</p>
+                            </div>
+                            <div class="bg-accent p-3 rounded-circle text-white shadow-lg">
+                                <i class="bi bi-cpu fs-3"></i>
+                            </div>
+                        </div>
+                        <div class="row g-4 align-items-center mt-2">
+                            <div class="col-md-7">
+                                <img src="assets/images/engine.png" class="img-fluid rounded-4 shadow-xl"
+                                    alt="Engine Precision">
+                            </div>
+                            <div class="col-md-5">
+                                <ul class="list-unstyled mb-4">
+                                    <li class="mb-3 d-flex align-items-center gap-3"><i
+                                            class="bi bi-check2-circle text-accent fs-4"></i> <span>Computerized
+                                            Scans</span></li>
+                                    <li class="mb-3 d-flex align-items-center gap-3"><i
+                                            class="bi bi-check2-circle text-accent fs-4"></i> <span>Component
+                                            Tuning</span></li>
+                                    <li class="mb-3 d-flex align-items-center gap-3"><i
+                                            class="bi bi-check2-circle text-accent fs-4"></i> <span>Performance
+                                            Reports</span></li>
+                                </ul>
+                                <a href="service-details.html"
+                                    class="btn btn-outline-dark border-secondary border-opacity-25 rounded-pill w-100">Full
+                                    Intelligence</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Small Bento Item -->
+                <div class="col-lg-4">
+                    <div class="bento-card bg-accent text-white reveal-up border-0 shadow-lg d-flex flex-column h-100">
+                        <div class="mb-auto">
+                            <div class="badge bg-white text-accent mb-4 fw-bold shadow-sm">24/7 PRIORITY HUB</div>
+                            <h3 class="fw-bold mb-3">Emergency Response</h3>
+                            <p class="opacity-75 mb-4">Immediate roadside intervention and technical support in under 15
+                                minutes.</p>
+                            <div
+                                class="p-4 bg-white bg-opacity-10 border border-white border-opacity-10 rounded-32 mb-4 text-center">
+                                <i class="bi bi-lightning-charge-fill display-2 text-white"></i>
+                                <div class="mt-3 small opacity-75 fw-bold">12 ACTIVE UNITS NEARBY</div>
+                            </div>
+                        </div>
+                        <a href="booking.html"
+                            class="btn btn-light rounded-pill w-100 mt-auto fw-bold py-3 fs-5">ACTIVATE DISPATCH</a>
+                    </div>
+                </div>
+                <!-- Row with 3 Small Bentos -->
+                <div class="col-lg-4">
+                    <div class="bento-card reveal-up">
+                        <i class="bi bi-shield-check text-accent display-5 mb-3"></i>
+                        <h4 class="fw-bold">Safety First</h4>
+                        <p class="text-muted small">Every repair includes a free safety health check.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="bento-card reveal-up">
+                        <i class="bi bi-geo-alt text-accent display-5 mb-3"></i>
+                        <h4 class="fw-bold">Live Tracking</h4>
+                        <p class="text-muted small">Follow your mechanic in real-time on our map.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="bento-card reveal-up">
+                        <i class="bi bi-wallet2 text-accent display-5 mb-3"></i>
+                        <h4 class="fw-bold">Secure Pay</h4>
+                        <p class="text-muted small">Seamless digital payments and instant invoicing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- How It Works (Timeline) -->
+    <section class="pt-64 pb-80" style="background: rgba(var(--accent-rgb), 0.05);">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="text-center mb-64 reveal-on-scroll">
+                <h2 class="heading-large mb-4">How It <span class="text-accent">Works</span></h2>
+                <p class="body-large text-muted">A streamlined protocol for elite vehicle maintenance.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="timeline position-relative">
+                        <div class="row mb-48 reveal-on-scroll align-items-center">
+                            <div class="col-lg-2 text-center order-lg-2">
+                                <div class="mission-step shadow-lg scale-up">1</div>
+                            </div>
+                            <div class="col-lg-5 text-center text-lg-end mb-4 mb-lg-0 order-lg-1">
+                                <h4 class="h2 fw-bold mb-3">1. Book Online</h4>
+                                <p class="body-large text-muted pe-lg-4">Initiate the mission by selecting your service
+                                    Tier and coordinates via our encrypted booking hub.</p>
+                            </div>
+                            <div class="col-lg-5 order-lg-3"></div>
+                        </div>
+                        <div class="row mb-48 reveal-on-scroll align-items-center">
+                            <div class="col-lg-2 text-center order-lg-2">
+                                <div class="mission-step shadow-lg scale-up delay-1">2</div>
+                            </div>
+                            <div class="col-lg-5 text-center text-lg-start mb-4 mb-lg-0 order-lg-3">
+                                <h4 class="h2 fw-bold mb-3">2. Mechanic Arrives</h4>
+                                <p class="body-large text-muted ps-lg-4">A certified Tactical Mechanic arrives at your
+                                    location with a fully-equipped mobile operations hub.</p>
+                            </div>
+                            <div class="col-lg-5 order-lg-1"></div>
+                        </div>
+                        <div class="row mb-48 reveal-on-scroll align-items-center">
+                            <div class="col-lg-2 text-center order-lg-2">
+                                <div class="mission-step shadow-lg scale-up delay-2">3</div>
+                            </div>
+                            <div class="col-lg-5 text-center text-lg-end mb-4 mb-lg-0 order-lg-1">
+                                <h4 class="h2 fw-bold mb-3">3. Fixed & Done</h4>
+                                <p class="body-large text-muted pe-lg-4">Mission success: Work completed, digital audit
+                                    performed, and secure payment processed instantly.</p>
+                            </div>
+                            <div class="col-lg-5 order-lg-3"></div>
+                        </div>
+                        <div class="row reveal-on-scroll pb-0 align-items-center">
+                            <div class="col-lg-2 text-center order-lg-2">
+                                <div class="mission-step shadow-lg scale-up delay-3">4</div>
+                            </div>
+                            <div class="col-lg-5 text-center text-lg-start mb-4 mb-lg-0 order-lg-3">
+                                <h4 class="h2 fw-bold mb-3">4. Drive with Confidence</h4>
+                                <p class="body-large text-muted ps-lg-4">Access your digital service history and enjoy a
+                                    6-month performance warranty on all mission-critical repairs.</p>
+                            </div>
+                            <div class="col-lg-5 order-lg-1"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Digital Mission Audit (New) -->
+    <section class="pt-64 pb-120">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal-left">
+                    <div class="image-reveal-wrapper shadow-2xl border-accent border-opacity-10 border-8">
+                        <img src="assets/images/digital-audit.png" alt="Digital Audit Report" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal-right text-center text-lg-start">
+                    <div class="badge bg-accent text-white mb-3 px-3 py-1 rounded-pill fw-bold">PROTOCOL: TRANSPARENCY
+                    </div>
+                    <h2 class="display-medium fw-800 mb-24">Transparent <span class="text-accent">Mission Audit</span>
+                    </h2>
+                    <p class="body-large text-muted mb-40">After every deployment, we generate a comprehensive digital
+                        audit. See exactly what was fixed, view part serial numbers, and track health vitals on a
+                        futuristic 3D interface.</p>
+                    <div class="bento-card p-4 h-auto shadow-sm border-0 bg-primary text-white">
+                        <div class="d-flex align-items-center gap-4">
+                            <i class="bi bi-shield-lock-fill display-4 text-accent"></i>
+                            <div>
+                                <h4 class="fw-bold mb-1">Encrypted Record</h4>
+                                <p class="opacity-75 small mb-0">Your vehicle's lifespan, logged and secured in our
+                                    cloud hub.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Deployment Matrix (Unique Section) -->
+    <section class="pt-64 pb-120 bg-color overflow-hidden">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="text-center mb-64">
+                <div class="badge bg-accent text-white mb-3 px-3 py-1 rounded-pill fw-bold">SYSTEM STATUS: OPTIMIZED
+                </div>
+                <h2 class="display-medium fw-800">Active <span class="text-accent">Deployment Matrix</span></h2>
+                <p class="body-large text-muted mx-auto" style="max-width: 600px;">Real-time monitoring and specialized
+                    response protocols for every vehicle tier. Choose your level of engagement.</p>
+            </div>
+
+            <div class="deployment-grid">
+                <!-- Matrix Card 01 -->
+                <div class="matrix-card reveal-up">
+                    <div class="matrix-scanline"></div>
+                    <div class="card-number">01</div>
+                    <div class="matrix-icon">
+                        <i class="bi bi-patch-check"></i>
+                    </div>
+                    <h3 class="fw-bold mb-3">Rapid <br>Dispatch</h3>
+                    <p class="text-muted small mb-32">Immediate roadside intervention for lockouts, tire failure, and
+                        emergency fuel protocol.</p>
+                    <div class="d-flex align-items-center gap-2 mb-4">
+                        <span class="badge bg-success bg-opacity-10 text-success p-1 rounded-circle"><i
+                                class="bi bi-dot"></i></span>
+                        <span class="small fw-bold opacity-75">12 UNITS READY</span>
+                    </div>
+                    <a href="booking.html" class="btn btn-outline-dark btn-sm rounded-pill w-100">Initialize Unit</a>
+                </div>
+
+                <!-- Matrix Card 02 -->
+                <div class="matrix-card reveal-up delay-1">
+                    <div class="matrix-scanline"></div>
+                    <div class="card-number">02</div>
+                    <div class="matrix-icon">
+                        <i class="bi bi-cpu"></i>
+                    </div>
+                    <h3 class="fw-bold mb-3">Precision <br>Diagnostics</h3>
+                    <p class="text-muted small mb-32">Full computerized health audit, sensor calibration, and
+                        performance tuning at your location.</p>
+                    <div class="d-flex align-items-center gap-2 mb-4">
+                        <span class="badge bg-success bg-opacity-10 text-success p-1 rounded-circle"><i
+                                class="bi bi-dot"></i></span>
+                        <span class="small fw-bold opacity-75">8 UNITS ACTIVE</span>
+                    </div>
+                    <a href="booking.html" class="btn btn-outline-dark btn-sm rounded-pill w-100">Request Audit</a>
+                </div>
+
+                <!-- Matrix Card 03 -->
+                <div class="matrix-card reveal-up delay-2">
+                    <div class="matrix-scanline"></div>
+                    <div class="card-number">03</div>
+                    <div class="matrix-icon">
+                        <i class="bi bi-gear-wide-connected"></i>
+                    </div>
+                    <h3 class="fw-bold mb-3">Elite <br>Overhaul</h3>
+                    <p class="text-muted small mb-32">Heavy mechanical surgery, engine rebuilding, and transmission
+                        protocols in your driveway.</p>
+                    <div class="d-flex align-items-center gap-2 mb-4">
+                        <span class="badge bg-success bg-opacity-10 text-success p-1 rounded-circle"><i
+                                class="bi bi-dot"></i></span>
+                        <span class="small fw-bold opacity-75">4 COMMANDS RUNNING</span>
+                    </div>
+                    <a href="booking.html" class="btn btn-outline-dark btn-sm rounded-pill w-100">Engage Support</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="pt-64 pb-64 bg-color overflow-hidden">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal-on-scroll text-center text-lg-start">
+                    <div class="d-inline-block px-3 py-1 rounded-pill fw-bold text-accent mb-3"
+                        style="background: rgba(254, 44, 85, 0.1); font-size: 0.85rem; letter-spacing: 0.05em;">LIVE HUB
+                        CONNECT</div>
+                    <h2 class="display-medium fw-800 mb-24">Protocol: <span class="text-accent">Real-Time
+                            Tracking</span></h2>
+                    <p class="body-large text-muted mb-32">Eliminate uncertainty with our proprietary mission-tracking
+                        interface. Watch your Tactical Mechanic approach your coordinate in real-time with
+                        micro-precision updates.</p>
+
+                    <div class="row g-4 mb-48">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="bg-card shadow-sm p-3 rounded-circle text-accent">
+                                    <i class="bi bi-broadcast fs-4"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-0">Live Signal</h6>
+                                    <p class="small text-muted mb-0">Every 15 sec</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="bg-card shadow-sm p-3 rounded-circle text-accent">
+                                    <i class="bi bi-stopwatch fs-4"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-0">ETA Clock</h6>
+                                    <p class="small text-muted mb-0">Dynamic Recalc</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="dashboard.html" class="btn btn-accent px-5">Join the Mission Hub</a>
+                </div>
+                <div class="col-lg-6 reveal-on-scroll">
+                    <div class="card p-0 overflow-hidden shadow-2xl border-0" style="border-radius: 40px;">
+                        <img src="assets/images/mission-map.png" alt="Mission Control Map" class="img-fluid"
+                            style="max-height: 320px; width: 100%; object-fit: cover;">
+                        <div class="p-4 bg-card border-top border-secondary border-opacity-10">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="fw-bold m-0 text-main fs-5">Mechanic is En Route</h5>
+                                <span class="badge bg-accent px-3 py-2 rounded-pill shadow-accent-25">ACTIVE HUB</span>
+                            </div>
+                            <div class="progress bg-secondary bg-opacity-20 mb-3"
+                                style="height: 10px; border-radius: 10px;">
+                                <div class="progress-bar bg-accent progress-bar-striped progress-bar-animated"
+                                    role="progressbar" style="width: 75%;"></div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <p class="small text-accent fw-800 mb-0"><i class="bi bi-clock-fill me-2"></i>EST: 12
+                                    MINUTES</p>
+                                <p class="small text-muted mb-0">Hub ID: #CM-TACT-09</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-64 pt-80">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4 mb-48">
+                <div class="col-lg-3 col-12">
+                    <a class="navbar-brand text-white footer-logo mb-16 d-flex align-items-center gap-3 justify-content-center justify-content-center justify-content-md-start"
+                        href="index.html">
+                        <i class="bi bi-gear-wide-connected brand-icon"></i>
+                        <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+                    </a>
+                    <p class="opacity-75">Revolutionizing car repair by bringing the garage to you. Professional service
+                        anywhere, anytime.</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-12">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Our Services</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Hub</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-12">
+                    <h5 class="footer-heading">Our Services</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Engine Repair</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Battery Replacement</a>
+                        </li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Brake Service</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Emergency Help</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-12">
+                    <h5 class="footer-heading">Newsletter Hub</h5>
+                    <p class="opacity-75">Subscribe for maintenance tips and mission updates.</p>
+                    <form class="mt-4">
+                        <div class="input-group">
+                            <input type="email"
+                                class="form-control rounded-pill rounded-end-0 bg-transparent border-secondary border-opacity-25 text-white"
+                                placeholder="Email Address">
+                            <button class="btn btn-accent rounded-pill rounded-start-0" type="button"><i
+                                    class="bi bi-send"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="opacity-25">
+            <div class="text-center pb-3">
+                <p class="opacity-50 mb-0">&copy; 2026 CAR COMMAND. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Core Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Character Sync Engine for Hero Reveal (Desktop Only) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.innerWidth < 992) return; // Only Personal Computer View
+
+            const lines = document.querySelectorAll('.text-reveal-mask-single');
+            const wheel = document.querySelector('.scrolling-tire-single');
+            if (!wheel) return;
+
+            lines.forEach(line => {
+                const text = line.innerText;
+                line.innerHTML = text.split('').map(char => {
+                    if (char === ' ') return `<span class="char-unit" style="opacity: 0; white-space: pre;">${char}</span>`;
+                    return `<span class="char-unit" style="opacity: 0; display: inline-block; transform: translateY(5px); transition: all 0.3s ease;">${char}</span>`;
+                }).join('');
+            });
+
+            const syncChars = () => {
+                const wheelRect = wheel.getBoundingClientRect();
+                const wheelLead = wheelRect.left + (wheelRect.width * 0.35);
+
+                document.querySelectorAll('.char-unit').forEach(span => {
+                    const spanRect = span.getBoundingClientRect();
+                    if (spanRect.left < wheelLead && span.style.opacity === '0') {
+                        span.style.opacity = '1';
+                        span.style.transform = 'translateY(0)';
+                    }
+                });
+                requestAnimationFrame(syncChars);
+            };
+
+            requestAnimationFrame(syncChars);
+        });
+    </script>
+
+    <!-- Main JS (Theme Persistence, etc.) -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

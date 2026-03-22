@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Mechanical Services | CAR COMMAND</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="cursor-blob d-none d-xxl-block"></div>
+
+    <!-- Fixed Top Navbar -->
+    <nav class="navbar navbar-expand-xl">
+        <div class="container-fluid px-4 px-md-5">
+            <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Home
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2">
+                            <li><a class="dropdown-item rounded-3 mb-1" href="index.html"><i class="bi bi-house-door me-2 text-accent"></i>Home 1</a></li>
+                            <li><a class="dropdown-item rounded-3" href="home-2.html"><i class="bi bi-display me-2 text-accent"></i>Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 gap-lg-3">
+                    <a href="dashboard.html" class="nav-link p-0 d-flex align-items-center" title="Dashboard"><i class="bi bi-speedometer2 h4 mb-0"></i></a>
+                    <div class="theme-toggle"><i class="bi bi-moon-stars-fill"></i></div>
+                    <a href="login.html" class="btn btn-outline-dark px-4 py-2 d-none d-sm-inline-block">Login</a>
+                    <a href="booking.html" class="btn btn-accent px-4 py-2">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Offcanvas -->
+    <div class="offcanvas offcanvas-end rounded-start-4 shadow-lg border-0 bg-card" tabindex="-1" id="offcanvasNav">
+        <div class="offcanvas-header p-4 position-relative d-flex justify-content-center border-bottom border-secondary border-opacity-10">
+            <h5 class="offcanvas-title navbar-brand m-0">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </h5>
+            <button type="button" class="btn-close position-absolute end-0 me-4" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-4">
+            <ul class="navbar-nav gap-2">
+                <li class="nav-item">
+                    <a class="nav-link fw-bold text-accent d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#homeSubmenuMobile" role="button" aria-expanded="false" href="javascript:void(0)">
+                        HOME <i class="bi bi-chevron-down small"></i>
+                    </a>
+                    <div class="collapse" id="homeSubmenuMobile">
+                        <ul class="list-unstyled ps-3 mt-2">
+                            <li><a class="nav-link py-1 active" href="index.html">Home 1</a></li>
+                            <li><a class="nav-link py-1" href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mt-auto pt-4 border-top">
+                <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+                    <a href="dashboard.html" class="btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-speedometer2 fs-5"></i>
+                    </a>
+                    <div class="theme-toggle btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-moon-stars-fill fs-5"></i>
+                    </div>
+                </div>
+                <div class="d-flex flex-column gap-3">
+                    <a href="login.html" class="btn btn-outline-dark w-100 py-3 rounded-4">Login</a>
+                    <a href="booking.html" class="btn btn-accent w-100 py-3 rounded-4 fw-bold">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- Services Header -->
+    <section class="py-100">
+        <div class="container text-center">
+            <h1 class="display-3 fw-800 reveal-up active">Premium <span class="text-accent">Automotive</span> Care</h1>
+            <p class="body-large text-muted reveal-up delay-1 active mx-auto" style="max-width: 700px;">We take the hassle out of car maintenance. From emergency roadside help to complex engine rebuilds, our elite technicians come to you.</p>
+        </div>
+    </section>
+
+    <!-- Bento Services Grid -->
+    <section class="pb-100">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="bento-card reveal-up h-100 p-0 overflow-hidden shadow-sm hover-shadow">
+                        <img src="assets/images/engine.png" class="img-fluid w-100 object-fit-cover" alt="Engine" style="height: 400px;">
+                        <div class="p-40">
+                            <h2 class="h2 fw-800 mb-3">Advanced <span class="text-accent underline">Engine</span> Work</h2>
+                            <p class="body-medium text-muted">Precision diagnostics, timing belt synchronization, and factory-spec engine rebuilds performed at your secure location.</p>
+                            <a href="service-details.html" class="btn btn-outline-dark border-secondary border-opacity-25 rounded-pill mt-4">Full Specs & Authorization</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="bento-card reveal-up h-100 p-0 overflow-hidden shadow-sm hover-shadow">
+                        <img src="assets/images/brake.png" class="img-fluid w-100 object-fit-cover" alt="Brakes" style="height: 400px;">
+                        <div class="p-40">
+                            <h2 class="h2 fw-800 mb-3">Brake & <span class="text-accent underline">Safety</span> Systems</h2>
+                            <p class="body-medium text-muted">High-performance ceramic pad integration, precision disc resurfacing, and complex ABS telemetry troubleshooting.</p>
+                            <a href="service-details.html" class="btn btn-outline-dark border-secondary border-opacity-25 rounded-pill mt-4">Security Protocol Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bento-card reveal-up shadow-sm">
+                        <i class="bi bi-battery-charging text-accent display-4 mb-3"></i>
+                        <h3 class="fw-bold">Electronics Node</h3>
+                        <p class="text-muted">High-voltage battery installs & ECU cloud remapping for hybrid systems.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bento-card reveal-up shadow-sm">
+                        <i class="bi bi-droplet-half text-accent display-4 mb-3"></i>
+                        <h3 class="fw-bold">Eco Fluids Hub</h3>
+                        <p class="text-muted">Clean, vacuum-sealed & mess-free factory-spec oil/fluid changes.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bento-card reveal-up shadow-sm">
+                        <i class="bi bi-tools text-accent display-4 mb-3"></i>
+                        <h3 class="fw-bold">Suspension Grid</h3>
+                        <p class="text-muted">Performance shocks, precision struts, and recalibrated steering racks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section 6: Selection Matrix -->
+    <section class="py-100 bg-color">
+        <div class="container">
+            <h2 class="h1 fw-bold mb-80 text-center">Service <span class="text-accent">Vectors</span></h2>
+            <div class="landscape-grid-v2">
+                <div class="landscape-card-v2 reveal-up">
+                    <img src="assets/images/service-tiers.png" class="card-img" alt="Advanced Tiers">
+                    <div class="card-body-v2 text-center text-lg-start">
+                        <div class="badge rounded-pill bg-accent mb-3">ELITE PROTOCOL</div>
+                        <h3 class="fw-bold mb-3">Platinum Integrity</h3>
+                        <p class="text-muted body-large mb-4">Complete engine restoration, advanced telemetry calibration, and weekly health diagnostics. Designed for high-performance luxury assets.</p>
+                        <a href="pricing.html" class="btn btn-accent rounded-pill px-4">See Tier Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Mechanist Bio -->
+    <section class="py-100">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="bio-section-v2">
+                <div class="bio-img-wrapper reveal-left">
+                    <img src="assets/images/mechanic-profile.png" class="img-fluid" alt="Lead Mechanic">
+                </div>
+                <div class="bio-content-v2 reveal-right">
+                    <h5 class="text-accent fw-bold mb-2">FIELD COMMAND: LEAD</h5>
+                    <h2 class="display-4 fw-800 mb-4">Alpha-One <br>Mechanist Leo</h2>
+                    <p class="body-large text-muted pe-lg-5">With over 15 years in high-performance racing diagnostic centers, Mechanist Leo leads our primary reaction fleet. His expertise in ECU remapping and turbo-dynamic systems is unmatched.</p>
+                    <div class="bio-stats">
+                        <div class="bio-stat-node">
+                            <h4 class="fw-bold mb-0">8.2k</h4>
+                            <p class="small text-muted m-0">Missions</p>
+                        </div>
+                        <div class="bio-stat-node">
+                            <h4 class="fw-bold mb-0">99%</h4>
+                            <p class="small text-muted m-0">Rating</p>
+                        </div>
+                        <div class="bio-stat-node">
+                            <h4 class="fw-bold mb-0">L5</h4>
+                            <p class="small text-muted m-0">Tier Level</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Tactical Audit Matrix -->
+    <section class="py-100 bg-color overflow-hidden">
+        <div class="container">
+            <div class="row align-items-center g-5 mb-80">
+                <div class="col-lg-6 reveal-left">
+                    <h2 class="display-4 fw-800 mb-4">Tactical Audit <br><span class="text-accent">Matrix</span></h2>
+                    <p class="body-large text-muted mb-5 pe-lg-5">Experience absolute transparency with our surgical diagnostic protocol. We don't just repair—we perform a complete mechanical audit recorded in real-time for your digital history.</p>
+                    
+                    <div class="audit-nodes-v3">
+                        <div class="audit-node-v3 mb-4 reveal-up shadow-sm p-4 bg-card rounded-3 border-start border-4 border-accent">
+                            <div class="d-flex align-items-center gap-4">
+                                <div class="node-icon text-accent fs-3"><i class="bi bi-cpu-fill"></i></div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">01. Telemetry Analysis</h5>
+                                    <p class="small text-muted mb-0">Direct ECU link to identify micro-variations in engine performance.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="audit-node-v3 mb-4 reveal-up delay-1 shadow-sm p-4 bg-card rounded-3 border-start border-4 border-accent">
+                            <div class="d-flex align-items-center gap-4">
+                                <div class="node-icon text-accent fs-3"><i class="bi bi-water"></i></div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">02. Chemical Verification</h5>
+                                    <p class="small text-muted mb-0">Electronic fluid analysis to track viscosity and contamination levels.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="audit-node-v3 reveal-up delay-2 shadow-sm p-4 bg-card rounded-3 border-start border-4 border-accent">
+                            <div class="d-flex align-items-center gap-4">
+                                <div class="node-icon text-accent fs-3"><i class="bi bi-check-circle-fill"></i></div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">03. Torque Certification</h5>
+                                    <p class="small text-muted mb-0">Every critical bolt is tightened to factory specs with digital confirmation.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 position-relative">
+                    <div class="matrix-visual reveal-right rounded-40 shadow-2xl p-0 overflow-hidden bg-dark">
+                        <img src="assets/images/digital-audit.png" class="img-fluid" alt="Tactical Audit" style="opacity: 0.8;">
+                        <div class="matrix-overlay p-4 p-md-5 d-flex flex-column justify-content-end position-absolute top-0 start-0 w-100 h-100">
+                            <div class="badge bg-accent bg-opacity-75 text-dark align-self-start mb-3">SYSTEMS_CLEAN_OK</div>
+                            <h4 class="text-white fw-bold">Live Diagnostic Active</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-80">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4 mb-80">
+                <div class="col-lg-3 col-12 text-center text-md-start">
+                    <a class="navbar-brand text-white footer-logo mb-16 d-flex align-items-center gap-3 justify-content-center justify-content-center justify-content-md-start" href="index.html">
+                        <i class="bi bi-gear-wide-connected brand-icon"></i>
+                        <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+                    </a>
+                    <p class="opacity-75">Revolutionizing car repair by bringing the garage to you. Professional service anywhere, anytime.</p>
+                    <div class="d-flex justify-content-center justify-content-center justify-content-md-start gap-3 mt-4">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-12">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Our Services</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Hub</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-12">
+                    <h5 class="footer-heading">Our Services</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Engine Repair</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Battery Replacement</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Brake Service</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Emergency Help</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-12">
+                    <h5 class="footer-heading">Newsletter Hub</h5>
+                    <p class="opacity-75 text-center text-md-start">Subscribe for maintenance tips and mission updates.</p>
+                    <form class="mt-4">
+                        <div class="input-group">
+                            <input type="email" class="form-control rounded-pill rounded-end-0 bg-transparent border-secondary border-opacity-25 text-white" placeholder="Email Address">
+                            <button class="btn btn-accent rounded-pill rounded-start-0" type="button"><i class="bi bi-send"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="opacity-25">
+            <div class="text-center pb-3">
+                <p class="opacity-50 mb-0">&copy; 2026 CAR COMMAND. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparent Pricing | CAR COMMAND</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="cursor-blob d-none d-xxl-block"></div>
+
+    <!-- Fixed Top Navbar -->
+    <nav class="navbar navbar-expand-xl">
+        <div class="container-fluid px-4 px-md-5">
+            <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Home
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2">
+                            <li><a class="dropdown-item rounded-3 mb-1" href="index.html"><i class="bi bi-house-door me-2 text-accent"></i>Home 1</a></li>
+                            <li><a class="dropdown-item rounded-3" href="home-2.html"><i class="bi bi-display me-2 text-accent"></i>Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 gap-lg-3">
+                    <a href="dashboard.html" class="nav-link p-0 d-flex align-items-center" title="Dashboard"><i class="bi bi-speedometer2 h4 mb-0"></i></a>
+                    <div class="theme-toggle"><i class="bi bi-moon-stars-fill"></i></div>
+                    <a href="login.html" class="btn btn-outline-dark px-4 py-2 d-none d-sm-inline-block">Login</a>
+                    <a href="booking.html" class="btn btn-accent px-4 py-2">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Offcanvas -->
+    <div class="offcanvas offcanvas-end rounded-start-4 shadow-lg border-0 bg-card" tabindex="-1" id="offcanvasNav">
+        <div class="offcanvas-header p-4 position-relative d-flex justify-content-center border-bottom border-secondary border-opacity-10">
+            <h5 class="offcanvas-title navbar-brand m-0">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </h5>
+            <button type="button" class="btn-close position-absolute end-0 me-4" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-4">
+            <ul class="navbar-nav gap-2">
+                <li class="nav-item">
+                    <a class="nav-link fw-bold text-accent d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#homeSubmenuMobile" role="button" aria-expanded="false" href="javascript:void(0)">
+                        HOME <i class="bi bi-chevron-down small"></i>
+                    </a>
+                    <div class="collapse" id="homeSubmenuMobile">
+                        <ul class="list-unstyled ps-3 mt-2">
+                            <li><a class="nav-link py-1 active" href="index.html">Home 1</a></li>
+                            <li><a class="nav-link py-1" href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mt-auto pt-4 border-top">
+                <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+                    <a href="dashboard.html" class="btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-speedometer2 fs-5"></i>
+                    </a>
+                    <div class="theme-toggle btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-moon-stars-fill fs-5"></i>
+                    </div>
+                </div>
+                <div class="d-flex flex-column gap-3">
+                    <a href="login.html" class="btn btn-outline-dark w-100 py-3 rounded-4">Login</a>
+                    <a href="booking.html" class="btn btn-accent w-100 py-3 rounded-4 fw-bold">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pricing Header -->
+    <section class="pt-120 pb-64">
+        <div class="container text-center">
+            <h1 class="display-3 fw-800 reveal-up active">Transparent <span class="text-accent">Pricing</span></h1>
+            <p class="body-large text-muted reveal-up delay-1 active mx-auto" style="max-width: 600px;">No hidden fees. No surprise surcharges. Just pure professional maintenance value delivered to your door.</p>
+        </div>
+    </section>
+
+    <!-- Grid Pricing Cards -->
+    <section class="pb-64">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4 align-items-center">
+                <!-- Basic Plan -->
+                <div class="col-md-4">
+                    <div class="bento-card reveal-up">
+                        <h4 class="fw-bold mb-4">Silver Check</h4>
+                        <div class="display-small mb-4">$49 <span class="text-muted fs-6">/ service call</span></div>
+                        <ul class="navbar-nav gap-3 mb-5">
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>Full Health Scanner</li>
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>Fluid Top-ups</li>
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>Brake Pad Inspection</li>
+                            <li class="nav-item opacity-50"><i class="bi bi-x-circle me-2"></i>Major Parts & Labor</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-outline-dark border-secondary border-opacity-25 rounded-pill w-100">Book Basic</a>
+                    </div>
+                </div>
+                <!-- Premium Plan (Scale Up) -->
+                <div class="col-md-4">
+                    <div class="bento-card border-accent reveal-up shadow-lg" style="transform: scale(1.05);">
+                        <div class="badge rounded-pill bg-accent mb-4">RECOMMENDED</div>
+                        <h4 class="fw-bold mb-4">Gold Engine</h4>
+                        <div class="display-small mb-4 text-accent">$129 <span class="text-muted fs-6">/ service call</span></div>
+                        <ul class="navbar-nav gap-3 mb-5">
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>Oil & Filter Change</li>
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>Computerized Mapping</li>
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>Suspension Analysis</li>
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>Fuel System Cleanup</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-accent rounded-pill w-100">Go Premium</a>
+                    </div>
+                </div>
+                <!-- Platinum Plan -->
+                <div class="col-md-4">
+                    <div class="bento-card reveal-up">
+                        <h4 class="fw-bold mb-4">Platinum Elite</h4>
+                        <div class="display-small mb-4">$299 <span class="text-muted fs-6">/ comprehensive</span></div>
+                        <ul class="navbar-nav gap-3 mb-5">
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>Complete Restoration</li>
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>Transmission Flush</li>
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>24/7 Priority Support</li>
+                            <li class="nav-item fw-500"><i class="bi bi-check-circle-fill text-accent me-2"></i>1-Year Repair Warranty</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-outline-dark border-secondary border-opacity-25 rounded-pill w-100">Book Elite</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Bento Style -->
+    <section class="py-64 bg-color">
+        <div class="container">
+            <h2 class="h1 fw-bold text-center mb-48">Common <span class="text-accent">Questions</span></h2>
+            <div class="row g-4 text-center text-md-start justify-content-center">
+                <div class="col-12">
+                    <div class="bg-card faq-card-interactive p-48 rounded-40 border border-secondary border-opacity-25 reveal-up">
+                        <h4 class="fw-bold mb-3">Do you handle emergencies?</h4>
+                        <p class="text-muted mb-0">Yes, we provide 24/7 roadside assistance within a 30-mile radius. Call our priority line for immediate dispatch.</p>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="bg-card faq-card-interactive p-48 rounded-40 border border-secondary border-opacity-25 reveal-up delay-1">
+                        <h4 class="fw-bold mb-3">What about parts?</h4>
+                        <p class="text-muted mb-0">We use only high-performance, manufacturer-approved parts. All parts installed by us come with a minimum 6-month warranty.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Comparison Matrix Selection -->
+    <section class="py-64 bg-color">
+        <div class="container pb-64">
+            <h2 class="h1 fw-bold text-center mb-48">Plan <span class="text-accent">Differentiators</span></h2>
+            <div class="matrix-scroll-wrapper">
+                <div class="compare-matrix-v2 reveal-up">
+                    <!-- Headers -->
+                    <div class="compare-cell compare-header-cell">FEATURES</div>
+                    <div class="compare-cell compare-header-cell text-main pt-4 pb-4">SILVER</div>
+                    <div class="compare-cell compare-header-cell text-accent pt-4 pb-4">GOLD</div>
+                    <div class="compare-cell compare-header-cell pt-4 pb-4">PLATINUM</div>
+                    
+                    <!-- Row 1 -->
+                    <div class="compare-cell fw-600 compare-label-cell">Diagnostics</div>
+                    <div class="compare-cell"><i class="bi bi-check-circle-fill text-accent bi-check-matrix"></i></div>
+                    <div class="compare-cell"><i class="bi bi-check-circle-fill text-accent bi-check-matrix"></i></div>
+                    <div class="compare-cell"><i class="bi bi-check-circle-fill text-accent bi-check-matrix"></i></div>
+                    
+                    <!-- Row 2 -->
+                    <div class="compare-cell fw-600 compare-label-cell">Major Engine Repair</div>
+                    <div class="compare-cell text-muted small">Extra Fee</div>
+                    <div class="compare-cell"><i class="bi bi-check-circle-fill text-accent bi-check-matrix"></i></div>
+                    <div class="compare-cell"><i class="bi bi-check-circle-fill text-accent bi-check-matrix"></i></div>
+                    
+                    <!-- Row 3 -->
+                    <div class="compare-cell fw-600 compare-label-cell">ECU Remapping</div>
+                    <div class="compare-cell text-muted small">N/A</div>
+                    <div class="compare-cell text-muted small">Add-on</div>
+                    <div class="compare-cell"><i class="bi bi-check-circle-fill text-accent bi-check-matrix"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Fleet Commander Access -->
+    <section class="py-64">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="enterprise-banner-v2 reveal-up text-center text-white">
+                <div class="p-5 p-lg-8">
+                    <h2 class="display-4 fw-800 mb-4">Enterprise <br><span class="text-accent">Fleet Reaction</span></h2>
+                    <p class="body-large opacity-75 mb-80 mx-auto" style="max-width: 600px;">Managing 5+ vehicles? Unlock priority reaction times, custom rates, and designated field mechanists for your entire business fleet.</p>
+                    <a href="booking.html" class="btn btn-accent btn-tactical-cta rounded-pill">Initiate Fleet Protocol</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Efficiency Protocol Value -->
+    <section class="py-64 bg-color">
+        <div class="container">
+            <h2 class="h1 fw-bold text-center mb-64">The Value <span class="text-accent">Matrix</span></h2>
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 reveal-left">
+                    <img src="assets/images/value-calc.png" class="img-fluid rounded-40 shadow-2xl" alt="Value Audit">
+                </div>
+                <div class="col-lg-6">
+                    <div class="value-protocol-grid">
+                        <div class="value-node reveal-up">
+                            <h4 class="fw-bold mb-2">94%</h4>
+                            <p class="text-muted small">Efficiency Boost</p>
+                        </div>
+                        <div class="value-node reveal-up delay-1">
+                            <h4 class="fw-bold mb-2">$850+</h4>
+                            <p class="text-muted small">Avg. Annual Savings</p>
+                        </div>
+                        <div class="value-node reveal-up delay-2">
+                            <h4 class="fw-bold mb-2">0%</h4>
+                            <p class="text-muted small">Hidden Fees</p>
+                        </div>
+                    </div>
+                    <p class="body-large text-muted mt-5 pe-lg-5">Our data-driven approach identifies potential engine failures before they happen, saving you thousands in major part replacements over your car's lifespan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-120 pt-80">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4 mb-80">
+                <div class="col-lg-3 col-12 text-center text-md-start">
+                    <a class="navbar-brand text-white footer-logo mb-16 d-flex align-items-center gap-3 justify-content-center justify-content-center justify-content-md-start" href="index.html">
+                        <i class="bi bi-gear-wide-connected brand-icon"></i>
+                        <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+                    </a>
+                    <p class="opacity-75">Revolutionizing car repair by bringing the garage to you. Professional service anywhere, anytime.</p>
+                    <div class="d-flex justify-content-center justify-content-center justify-content-md-start gap-3 mt-4">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-12">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Our Services</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Hub</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-12">
+                    <h5 class="footer-heading">Our Services</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Engine Repair</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Battery Replacement</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Brake Service</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Emergency Help</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-12">
+                    <h5 class="footer-heading">Newsletter Hub</h5>
+                    <p class="opacity-75 text-center text-md-start">Subscribe for maintenance tips and mission updates.</p>
+                    <form class="mt-4">
+                        <div class="input-group">
+                            <input type="email" class="form-control rounded-pill rounded-end-0 bg-transparent border-secondary border-opacity-25 text-white" placeholder="Email Address">
+                            <button class="btn btn-accent rounded-pill rounded-start-0" type="button"><i class="bi bi-send"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="opacity-25">
+            <div class="text-center pb-3">
+                <p class="opacity-50 mb-0">&copy; 2026 CAR COMMAND. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

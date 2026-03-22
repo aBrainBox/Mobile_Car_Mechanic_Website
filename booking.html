@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserve Operations | CAR COMMAND</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-color overflow-x-hidden">
+
+    <div class="cursor-blob d-none d-xxl-block"></div>
+
+    <!-- Fixed Top Navbar -->
+    <nav class="navbar navbar-expand-xl">
+        <div class="container-fluid px-4 px-md-5">
+            <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Home
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2">
+                            <li><a class="dropdown-item rounded-3 mb-1" href="index.html"><i class="bi bi-house-door me-2 text-accent"></i>Home 1</a></li>
+                            <li><a class="dropdown-item rounded-3" href="home-2.html"><i class="bi bi-display me-2 text-accent"></i>Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 gap-lg-3">
+                    <a href="dashboard.html" class="nav-link p-0 d-flex align-items-center" title="Dashboard"><i class="bi bi-speedometer2 h4 mb-0"></i></a>
+                    <div class="theme-toggle"><i class="bi bi-moon-stars-fill"></i></div>
+                    <a href="login.html" class="btn btn-outline-dark px-4 py-2 d-none d-sm-inline-block">Login</a>
+                    <a href="booking.html" class="btn btn-accent px-4 py-2">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Offcanvas -->
+    <div class="offcanvas offcanvas-end rounded-start-4 shadow-lg border-0 bg-card" tabindex="-1" id="offcanvasNav">
+        <div class="offcanvas-header p-4 position-relative d-flex justify-content-center border-bottom border-secondary border-opacity-10">
+            <h5 class="offcanvas-title navbar-brand m-0">
+                <i class="bi bi-gear-wide-connected brand-icon"></i>
+                <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+            </h5>
+            <button type="button" class="btn-close position-absolute end-0 me-4" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-4">
+            <ul class="navbar-nav gap-2">
+                <li class="nav-item">
+                    <a class="nav-link fw-bold text-accent d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#homeSubmenuMobile" role="button" aria-expanded="false" href="javascript:void(0)">
+                        HOME <i class="bi bi-chevron-down small"></i>
+                    </a>
+                    <div class="collapse" id="homeSubmenuMobile">
+                        <ul class="list-unstyled ps-3 mt-2">
+                            <li><a class="nav-link py-1 active" href="index.html">Home 1</a></li>
+                            <li><a class="nav-link py-1" href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mt-auto pt-4 border-top">
+                <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+                    <a href="dashboard.html" class="btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-speedometer2 fs-5"></i>
+                    </a>
+                    <div class="theme-toggle btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
+                        <i class="bi bi-moon-stars-fill fs-5"></i>
+                    </div>
+                </div>
+                <div class="d-flex flex-column gap-3">
+                    <a href="login.html" class="btn btn-outline-dark w-100 py-3 rounded-4">Login</a>
+                    <a href="booking.html" class="btn btn-accent w-100 py-3 rounded-4 fw-bold">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Header -->
+    <section class="py-100">
+        <div class="container text-center">
+            <h1 class="display-3 fw-800 reveal-up active">Reserve <span class="text-accent">Operations</span></h1>
+            <p class="body-large text-muted reveal-up delay-1 active mx-auto" style="max-width: 600px;">Schedule your premium mobile service in seconds. Our dispatchers will coordinate the closest elite technician.</p>
+        </div>
+    </section>
+
+    <!-- Stepped Bento Form -->
+    <section class="pb-100">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4">
+                <!-- Step 1: Vehicle -->
+                <div class="col-lg-8">
+                    <div class="bento-card reveal-up active shadow-sm">
+                        <div class="d-flex align-items-center gap-3 mb-5">
+                            <span class="badge rounded-circle bg-accent p-3 d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">1</span>
+                            <h2 class="h3 fw-bold mb-0">Vehicle Intelligence</h2>
+                        </div>
+                        <div class="row g-4">
+                            <div class="col-12">
+                                <label class="form-label text-muted small fw-bold">CAR MODEL YEAR</label>
+                                <input type="number" class="form-control rounded-pill bg-card border border-secondary border-opacity-25 p-3 px-4 shadow-none" placeholder="2024" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted small fw-bold">BRAND / MANUFACTURER</label>
+                                <input type="text" class="form-control rounded-pill bg-card border border-secondary border-opacity-25 p-3 px-4 shadow-none" placeholder="e.g. BMW" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted small fw-bold">SPECIFIC MODEL / TRIM</label>
+                                <input type="text" class="form-control rounded-pill bg-card border border-secondary border-opacity-25 p-3 px-4 shadow-none" placeholder="e.g. M4 Competition" required>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Service Selection -->
+                <div class="col-lg-4">
+                    <div class="bento-card reveal-up active delay-1 shadow-sm">
+                        <div class="d-flex align-items-center gap-3 mb-5">
+                            <span class="badge rounded-circle bg-accent p-3 d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">2</span>
+                            <h2 class="h3 fw-bold mb-0">Main Focus</h2>
+                        </div>
+                        <div class="list-group gap-2 border-0">
+                            <label class="list-group-item bg-card border border-secondary border-opacity-10 rounded-pill p-3 px-4 d-flex align-items-center gap-3 cursor-pointer mb-2">
+                                <input class="form-check-input mt-0 bg-transparent border-secondary" type="radio" name="service" checked>
+                                <span class="fw-bold">Full Diagnostics</span>
+                            </label>
+                            <label class="list-group-item bg-card border border-secondary border-opacity-10 rounded-pill p-3 px-4 d-flex align-items-center gap-3 cursor-pointer mb-2">
+                                <input class="form-check-input mt-0 bg-transparent border-secondary" type="radio" name="service">
+                                <span class="fw-bold">Brake Service</span>
+                            </label>
+                            <label class="list-group-item bg-card border border-secondary border-opacity-10 rounded-pill p-3 px-4 d-flex align-items-center gap-3 cursor-pointer mb-2">
+                                <input class="form-check-input mt-0 bg-transparent border-secondary" type="radio" name="service">
+                                <span class="fw-bold">Oil & Fluids</span>
+                            </label>
+                            <label class="list-group-item bg-card border border-secondary border-opacity-10 rounded-pill p-3 px-4 d-flex align-items-center gap-3 cursor-pointer mb-2">
+                                <input class="form-check-input mt-0 bg-transparent border-secondary" type="radio" name="service">
+                                <span class="fw-bold">Engine Repair</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Logistics (Full Width) -->
+                <div class="col-12">
+                    <div class="bento-card reveal-up active delay-2 shadow-sm">
+                        <div class="d-flex align-items-center gap-3 mb-5">
+                            <span class="badge rounded-circle bg-accent p-3 d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">3</span>
+                            <h2 class="h3 fw-bold mb-0">Mission Logistics</h2>
+                        </div>
+                        <div class="row g-4 mb-5">
+                            <div class="col-12">
+                                <label class="form-label text-muted small fw-bold">DEPLOYMENT DATE</label>
+                                <input type="date" class="form-control rounded-pill bg-card border border-secondary border-opacity-25 p-3 px-4 shadow-none" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted small fw-bold">DEPLOYMENT LOCATION</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control rounded-pill rounded-end-0 bg-card border border-secondary border-opacity-25 p-3 px-4 shadow-none" placeholder="Street Address" required>
+                                    <button class="btn btn-accent rounded-pill rounded-start-0 px-4" type="button"><i class="bi bi-geo-alt"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <button class="btn btn-accent rounded-pill px-4 py-2 px-md-5 py-md-3 fw-bold shadow-lg shadow-accent-25">CONFIRM MISSION PARAMETERS</button>
+                            <p class="text-muted small mt-4">By confirming, you authorize dispatch for the selected window.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-120 pt-80">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4 mb-80">
+                <div class="col-lg-3 col-12 text-center text-md-start">
+                    <a class="navbar-brand text-white footer-logo mb-16 d-flex align-items-center gap-3 justify-content-center justify-content-center justify-content-md-start" href="index.html">
+                        <i class="bi bi-gear-wide-connected brand-icon"></i>
+                        <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
+                    </a>
+                    <p class="opacity-75">Revolutionizing car repair by bringing the garage to you. Professional service anywhere, anytime.</p>
+                    <div class="d-flex justify-content-center justify-content-center justify-content-md-start gap-3 mt-4">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-12">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Our Services</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Hub</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-12">
+                    <h5 class="footer-heading">Our Services</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Engine Repair</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Battery Replacement</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Brake Service</a></li>
+                        <li class="nav-item"><a href="service-details.html" class="nav-link">Emergency Help</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-12">
+                    <h5 class="footer-heading">Newsletter Hub</h5>
+                    <p class="opacity-75 text-center text-md-start">Subscribe for maintenance tips and mission updates.</p>
+                    <form class="mt-4">
+                        <div class="input-group">
+                            <input type="email" class="form-control rounded-pill rounded-end-0 bg-transparent border-secondary border-opacity-25 text-white" placeholder="Email Address">
+                            <button class="btn btn-accent rounded-pill rounded-start-0" type="button"><i class="bi bi-send"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="opacity-25">
+            <div class="text-center pb-3">
+                <p class="opacity-50 mb-0">&copy; 2026 CAR COMMAND. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
