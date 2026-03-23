@@ -316,6 +316,23 @@ h1, h2, h3, h4, h5, h6 {
     transition: all 0.3s ease;
 }
 
+/* Header icon controls (Dashboard + Theme) hover */
+.navbar a[title="Dashboard"],
+.navbar .theme-toggle {
+    transition: all 0.3s ease;
+    border-radius: 999px;
+}
+
+.navbar a[title="Dashboard"]:hover,
+.navbar a[title="Dashboard"]:focus-visible,
+.navbar .theme-toggle:hover,
+.navbar .theme-toggle:focus-visible {
+    color: var(--accent) !important;
+    background: rgba(var(--accent-rgb), 0.12);
+    box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.18);
+    transform: translateY(-1px);
+}
+
 .dropdown-menu {
     background-color: var(--card-bg) !important;
     border: 1px solid var(--border-color) !important;
@@ -386,6 +403,33 @@ footer .nav-link:hover {
 
 [data-theme="dark"] .btn-outline-dark {
     color: #FFF !important;
+}
+
+/* Header login button: dark mode hover highlight */
+[data-theme="dark"] .navbar .btn-outline-dark:hover,
+[data-theme="dark"] .navbar .btn-outline-dark:focus-visible {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: #fff !important;
+    box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.2), 0 10px 22px rgba(var(--accent-rgb), 0.35);
+}
+
+/* Home-1 Engine Precision CTA: dark mode hover highlight only */
+[data-theme="dark"] .bento-card a[href="service-details.html"].btn-outline-dark:hover,
+[data-theme="dark"] .bento-card a[href="service-details.html"].btn-outline-dark:focus-visible {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: #FFF !important;
+    box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.2), 0 10px 22px rgba(var(--accent-rgb), 0.32);
+}
+
+/* Pricing page: dark mode highlight for Book Basic / Book Elite buttons */
+[data-theme="dark"] a[href="booking.html"].btn-outline-dark.border-secondary.border-opacity-25.rounded-pill.w-100:hover,
+[data-theme="dark"] a[href="booking.html"].btn-outline-dark.border-secondary.border-opacity-25.rounded-pill.w-100:focus-visible {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: #fff !important;
+    box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.22), 0 12px 24px rgba(var(--accent-rgb), 0.35);
 }
 
 .btn-accent:hover {
@@ -662,8 +706,12 @@ footer .d-flex.gap-3 a:hover {
     transform: translateY(-5px) scale(1.1);
 }
 
-.footer-logo, .footer-logo span {
+.footer-logo {
     color: var(--text-main) !important;
+}
+
+.footer-logo .text-accent {
+    color: var(--accent) !important;
 }
 
 @media (max-width: 991px) {
@@ -823,12 +871,14 @@ footer .d-flex.gap-3 a:hover {
 .mission-hud {
     position: absolute;
     top: 0; left: 0; width: 100%; height: 100%;
-    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 60%);
+    background:
+        linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, transparent 40%),
+        linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.25) 58%, transparent 100%);
     padding: 32px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    opacity: 0.9;
+    opacity: 1;
     z-index: 2;
 }
 
@@ -866,6 +916,18 @@ footer .d-flex.gap-3 a:hover {
 .hud-bottom {
     transform: translateY(10px);
     transition: transform 0.4s ease;
+}
+
+.mission-hud .hud-bottom h4,
+.mission-hud .hud-bottom p,
+.mission-hud .hud-status,
+.mission-hud .hud-id {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+}
+
+.mission-hud .hud-bottom p {
+    color: rgba(255, 255, 255, 0.92) !important;
+    opacity: 1 !important;
 }
 
 .mission-card:hover .hud-bottom {
@@ -1044,6 +1106,145 @@ footer .d-flex.gap-3 a:hover {
     }
     .bento-card {
         padding: 24px !important;
+    }
+}
+
+/* 6.0 Desktop Auth Card Overflow Guard (Login/Register) */
+@media (min-width: 992px) {
+    .auth-page {
+        align-items: flex-start !important;
+        padding: 24px 0;
+    }
+    .auth-page main.container {
+        padding-top: 8px;
+        padding-bottom: 24px;
+    }
+}
+
+/* Hide back-to-top only on Login/Register pages */
+.auth-page .back-to-top {
+    display: none !important;
+}
+
+/* Auth links + signup checkbox clarity */
+.auth-page .auth-card a.text-accent {
+    transition: color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.auth-page .auth-card a.text-accent:hover,
+.auth-page .auth-card a.text-accent:focus-visible {
+    color: #ffffff !important;
+    background-color: var(--accent);
+    border-radius: 999px;
+    padding: 2px 8px;
+    box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.22);
+    text-decoration: none !important;
+}
+
+.auth-page .auth-card .form-check-input {
+    width: 1.05rem;
+    height: 1.05rem;
+    border: 1.5px solid rgba(15, 23, 42, 0.55) !important;
+    background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+[data-theme="dark"] .auth-page .auth-card .form-check-input {
+    border-color: rgba(255, 255, 255, 0.7) !important;
+    background-color: rgba(20, 20, 22, 0.9) !important;
+}
+
+.auth-page .auth-card .form-check-input:checked {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+}
+
+/* 6.0b Mobile/Tablet Auth Card Overflow Guard (Login/Register) */
+@media (max-width: 991px) {
+    .auth-page {
+        align-items: flex-start !important;
+        padding: 12px 0 20px;
+    }
+    .auth-page main.container {
+        padding-top: 52px;
+        padding-bottom: 20px;
+    }
+}
+
+/* 6.1 Ultra-Mobile Auth Cards (Login/Register @ 300x640) */
+@media (max-width: 360px) {
+    .auth-page {
+        align-items: flex-start !important;
+        padding: 8px 4px 16px;
+    }
+    .auth-page main.container {
+        max-width: 100% !important;
+        padding-left: 4px !important;
+        padding-right: 4px !important;
+    }
+    .auth-page .auth-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 18px 12px !important;
+        border-radius: 28px !important;
+    }
+    .auth-page .auth-card .text-center > a.d-inline-flex {
+        flex-wrap: nowrap !important;
+        white-space: nowrap;
+        gap: 8px !important;
+    }
+    .auth-page .auth-card .h2 {
+        font-size: 1.65rem !important;
+        line-height: 1.05;
+        margin-bottom: 0 !important;
+    }
+    .auth-page .auth-card .display-4 {
+        font-size: 1.75rem !important;
+        margin-bottom: 0 !important;
+    }
+    .auth-page .auth-card .form-label {
+        font-size: 0.68rem !important;
+        margin-left: 8px !important;
+    }
+    .auth-page .auth-card .form-control,
+    .auth-page .auth-card .form-select {
+        font-size: 0.95rem !important;
+        padding: 10px 14px !important;
+    }
+    .auth-page .auth-card .btn {
+        font-size: 0.95rem !important;
+        padding-top: 11px !important;
+        padding-bottom: 11px !important;
+    }
+    .auth-page .auth-card .btn-social-tactical {
+        width: 42px;
+        height: 42px;
+        font-size: 1rem;
+    }
+    .auth-page .auth-card .small {
+        font-size: 0.78rem !important;
+    }
+    .auth-page .position-fixed.top-0.end-0 {
+        top: 2px !important;
+        right: 2px !important;
+        padding: 4px !important;
+    }
+    .auth-page .position-fixed.top-0.end-0 > .d-flex {
+        padding: 6px !important;
+        gap: 6px !important;
+    }
+    .auth-page .position-fixed.top-0.end-0 .theme-toggle {
+        width: 30px;
+        height: 30px;
+        min-width: 30px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        padding: 0 !important;
+    }
+    .auth-page .position-fixed.top-0.end-0 .theme-toggle i {
+        font-size: 0.88rem;
+        line-height: 1;
     }
 }
 
@@ -1232,12 +1433,28 @@ img {
 
 @media (max-width: 991px) {
     .metric-grid-v2 { grid-template-columns: repeat(2, 1fr); }
-    .split-hero-v2 { flex-direction: column; }
+    .split-hero-v2 {
+        flex-direction: column;
+        min-height: auto;
+    }
+    .split-content { flex: none; }
+    .split-image {
+        flex: none;
+        width: 100%;
+        min-height: 460px;
+        height: 460px;
+        mask-image: none;
+        -webkit-mask-image: none;
+    }
     .tech-bento-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 639px) {
     .metric-grid-v2 { grid-template-columns: 1fr; }
     .split-content { padding: 40px; }
+    .split-image {
+        min-height: 280px;
+        height: 280px;
+    }
 }
 
 /* Section 6: Mission Control Tiers */
@@ -1647,6 +1864,7 @@ body:not([data-theme="dark"]) .compare-cell {
 .k-image-assembly {
     height: 520px;
     perspective: 2000px;
+    position: relative;
 }
 
 @media (max-width: 991px) {
@@ -1702,6 +1920,16 @@ body:not([data-theme="dark"]) .compare-cell {
         width: 150px !important;
         height: 250px !important;
     }
+    .pointer-1 {
+        top: 14%;
+        left: -8px;
+        right: auto;
+    }
+    .pointer-2 {
+        left: 58%;
+        right: auto;
+        bottom: 7%;
+    }
 }
 
 .k-panel {
@@ -1747,8 +1975,17 @@ body:not([data-theme="dark"]) .compare-cell {
     z-index: 20;
 }
 
-.pointer-1 { top: 25%; right: 40%; }
-.pointer-2 { bottom: 20%; right: 10%; }
+.pointer-1 {
+    top: 22%;
+    left: -10px;
+    right: auto;
+}
+
+.pointer-2 {
+    left: 64%;
+    right: auto;
+    bottom: 6%;
+}
 
 .pulse-glow {
     width: 12px;
@@ -1784,6 +2021,21 @@ body:not([data-theme="dark"]) .compare-cell {
     .btn-kinetic {
         padding: 15px 30px !important;
         font-size: 0.85rem;
+    }
+    .k-pointer {
+        gap: 10px;
+    }
+    .pointer-1 {
+        left: -6px;
+    }
+    .pointer-2 {
+        left: 53%;
+        bottom: 6%;
+    }
+    .pointer-label {
+        font-size: 0.52rem;
+        letter-spacing: 0.08em;
+        padding: 3px 8px;
     }
 }
 
@@ -1861,6 +2113,40 @@ body:not([data-theme="dark"]) .compare-cell {
 .form-check-input:focus {
     box-shadow: 0 0 0 0.25rem rgba(var(--accent-rgb), 0.1) !important;
     border-color: var(--accent) !important;
+}
+
+/* Booking page dark mode: radio + date icon visibility */
+[data-theme="dark"] .booking-page .form-check-input[type="radio"] {
+    border-color: rgba(255, 255, 255, 0.55) !important;
+    background-color: rgba(255, 255, 255, 0.04) !important;
+}
+
+[data-theme="dark"] .booking-page .form-check-input[type="radio"]:checked {
+    border-color: var(--accent) !important;
+    background-color: var(--accent) !important;
+}
+
+[data-theme="dark"] .booking-page input[type="date"] {
+    color-scheme: dark;
+}
+
+[data-theme="dark"] .booking-page input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1) brightness(1.9);
+    opacity: 0.95;
+    cursor: pointer;
+}
+
+/* Fallback selectors for dark mode date icon visibility */
+[data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator,
+body[data-theme="dark"] .booking-page input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1) brightness(2.2) contrast(1.1) !important;
+    opacity: 1 !important;
+}
+
+/* Force white calendar icon in dark mode */
+[data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: brightness(0) invert(1) !important;
+    opacity: 1 !important;
 }
 
 /* --- SOCIAL BUTTON THEME ADAPTATION --- */
@@ -2209,7 +2495,7 @@ body:not([data-theme="dark"]) .compare-cell {
 .audit-terminal:hover .text-main,
 .audit-terminal:hover .text-muted,
 .audit-terminal:hover .h3,
-.audit-terminal:hover .h5 {
+.audit-terminal:hover h5 {
     color: #FFFFFF !important;
 }
 
@@ -2319,6 +2605,14 @@ body:not([data-theme="dark"]) .compare-cell {
     font-size: 1rem;
     font-weight: 700;
     transition: all 0.3s ease;
+}
+
+.btn-tactical-cta.btn-outline-dark:hover,
+.btn-tactical-cta.btn-outline-dark:focus-visible {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: #fff !important;
+    box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.2), 0 12px 24px rgba(var(--accent-rgb), 0.35);
 }
 
 @media (min-width: 992px) {

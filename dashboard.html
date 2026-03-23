@@ -54,6 +54,30 @@
             }
         }
 
+        /* 1024px: behave like tablet/mobile (show hamburger nav) */
+        @media (min-width: 1024px) and (max-width: 1024px) {
+            body {
+                overflow-x: hidden;
+                overflow-y: auto;
+            }
+            .dashboard-header {
+                display: none !important;
+            }
+            .dashboard-grid {
+                margin-top: 56px;
+                display: block;
+                padding: 0 12px 12px 12px;
+                height: auto;
+                overflow: visible;
+            }
+            .dashboard-sidebar {
+                display: none !important;
+            }
+            .dashboard-content {
+                padding: 35px 15px 15px 15px !important;
+            }
+        }
+
         .dashboard-sidebar {
             background: var(--card-bg);
             border-right: 1px solid var(--border-color);
@@ -74,6 +98,14 @@
         @media (max-width: 1023px) {
             .dashboard-content { 
                 padding: 35px 15px 15px 15px !important; 
+            }
+        }
+
+        @media (max-width: 767px) {
+            .rt-ops-map {
+                width: calc(100% + 64px);
+                margin-left: -32px;
+                margin-right: -32px;
             }
         }
 
@@ -118,23 +150,8 @@
             <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
         </a>
 
-        <div class="d-flex align-items-center gap-4">
-            <div class="d-flex flex-column text-end pe-4 border-end border-secondary border-opacity-10">
-                <span class="fw-bold small text-accent">#MC-4402 HUB</span>
-                <span class="fw-800 small text-main">DASHBOARD COMMAND</span>
-            </div>
-            <div class="d-flex align-items-center gap-3">
-                <div class="theme-toggle btn-icon-sm"><i class="bi bi-moon-stars-fill"></i></div>
-                <div class="dropdown">
-                    <img src="https://ui-avatars.com/api/?name=Marcus+V&background=FE2C55&color=fff"
-                        class="rounded-circle cursor-pointer border border-2 border-accent p-1" width="44" height="44" data-bs-toggle="dropdown">
-                    <ul class="dropdown-menu dropdown-menu-end rounded-4 shadow-lg border-0 mt-2 p-3">
-                        <li class="px-3 py-2 border-bottom mb-2"><span class="fw-bold d-block">Marcus V.</span><small class="text-muted">Premium Member</small></li>
-                        <li><a class="dropdown-item rounded-3" href="#"><i class="bi bi-person me-2"></i>Profile</a></li>
-                        <li><a class="dropdown-item rounded-3 text-danger" href="login.html"><i class="bi bi-box-arrow-left me-2"></i>Sign Out</a></li>
-                    </ul>
-                </div>
-            </div>
+        <div class="d-flex align-items-center">
+            <div class="theme-toggle btn-icon-sm"><i class="bi bi-moon-stars-fill"></i></div>
         </div>
     </header>
 
@@ -165,6 +182,10 @@
                 <a href="#" class="side-nav-link"><i class="bi bi-chat-dots"></i> Message Center</a>
                 <a href="#" class="side-nav-link"><i class="bi bi-receipt"></i> Billing History</a>
             </nav>
+            <div class="mt-auto pt-4 border-top">
+                <a href="login.html" class="side-nav-link text-muted opacity-50"><i class="bi bi-box-arrow-left"></i>
+                    Logout</a>
+            </div>
         </aside>
 
         <!-- Main Content -->
@@ -221,7 +242,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="bg-color rounded-40 text-center position-relative border border-secondary border-opacity-10"
+                        <div class="rt-ops-map bg-color rounded-40 text-center position-relative border border-secondary border-opacity-10"
                             style="background: url('assets/images/map-dashboard.png') center/cover no-repeat; min-height: 480px;">
                             <div class="position-absolute bottom-0 end-0 p-4">
                                 <button class="btn btn-accent rounded-pill px-4 shadow-lg">Enlarge Map View</button>
