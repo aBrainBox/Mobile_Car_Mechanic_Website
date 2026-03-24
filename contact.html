@@ -50,12 +50,19 @@
             transition: 0.5s all ease;
         }
         
+        @media (max-width: 1200px) {
+            .form-panel, .info-panel { padding: 48px 32px; }
+            .info-panel .activation-card .h4 { font-size: 1.15rem !important; }
+            .info-panel .activation-card .h5 { font-size: 0.95rem !important; }
+            .info-panel .activation-card .h6 { font-size: 0.85rem !important; }
+        }
+        
         @media (max-width: 991px) {
             .contact-portal .row.g-0 > [class*="col-"] {
                 padding-left: 0 !important;
                 padding-right: 0 !important;
             }
-            .form-panel, .info-panel { padding: 40px; }
+            .form-panel, .info-panel { padding: 40px 24px; }
             .form-panel {
                 min-height: 780px;
                 padding-bottom: 88px;
@@ -71,20 +78,22 @@
         }
         @media (max-width: 639px) {
             .form-panel { min-height: 700px; }
+            .info-panel { padding: 40px 24px; }
+            .activation-card { gap: 15px !important; padding: 20px 16px; }
             .info-panel .activation-card h6 {
-                font-size: 0.72rem !important;
+                font-size: 0.7rem !important;
                 line-height: 1.15;
             }
             .info-panel .activation-card .h4 {
-                font-size: 1.25rem !important;
+                font-size: 1.1rem !important;
                 line-height: 1.15;
             }
             .info-panel .activation-card .h5 {
-                font-size: 1.05rem !important;
+                font-size: 0.88rem !important;
                 line-height: 1.2;
             }
             .info-panel .activation-card .h6 {
-                font-size: 0.92rem !important;
+                font-size: 0.8rem !important;
                 line-height: 1.2;
             }
         }
