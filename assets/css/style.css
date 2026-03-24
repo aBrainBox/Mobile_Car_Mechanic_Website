@@ -100,6 +100,24 @@
     gap: 12px;
 }
 
+.rtl-toggle {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: transparent;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    color: var(--text-main);
+}
+
+.rtl-toggle:hover {
+    background: rgba(var(--accent-rgb), 0.1) !important;
+    color: var(--accent) !important;
+}
+
 [data-theme="dark"] .navbar-toggler-icon {
     filter: invert(1) brightness(2);
 }

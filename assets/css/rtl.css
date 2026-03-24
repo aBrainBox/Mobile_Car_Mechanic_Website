@@ -1,0 +1,224 @@
+/* --- RTL SUPPORT --- */
+[dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+}
+
+[dir="rtl"] .ms-auto {
+    margin-right: auto !important;
+    margin-left: 0 !important;
+}
+
+[dir="rtl"] .me-auto {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+[dir="rtl"] .ms-1 { margin-right: .25rem !important; margin-left: 0 !important; }
+[dir="rtl"] .ms-2 { margin-right: .5rem !important; margin-left: 0 !important; }
+[dir="rtl"] .ms-3 { margin-right: 1rem !important; margin-left: 0 !important; }
+[dir="rtl"] .ms-4 { margin-right: 1.5rem !important; margin-left: 0 !important; }
+[dir="rtl"] .ms-5 { margin-right: 3rem !important; margin-left: 0 !important; }
+
+[dir="rtl"] .me-1 { margin-left: .25rem !important; margin-right: 0 !important; }
+[dir="rtl"] .me-2 { margin-left: .5rem !important; margin-right: 0 !important; }
+[dir="rtl"] .me-3 { margin-left: 1rem !important; margin-right: 0 !important; }
+[dir="rtl"] .me-4 { margin-left: 1.5rem !important; margin-right: 0 !important; }
+[dir="rtl"] .me-5 { margin-left: 3rem !important; margin-right: 0 !important; }
+
+[dir="rtl"] .ps-1 { padding-right: .25rem !important; padding-left: 0 !important; }
+[dir="rtl"] .ps-2 { padding-right: .5rem !important; padding-left: 0 !important; }
+[dir="rtl"] .ps-3 { padding-right: 1rem !important; padding-left: 0 !important; }
+[dir="rtl"] .ps-4 { padding-right: 1.5rem !important; padding-left: 0 !important; }
+[dir="rtl"] .ps-5 { padding-right: 3rem !important; padding-left: 0 !important; }
+
+[dir="rtl"] .pe-1 { padding-left: .25rem !important; padding-right: 0 !important; }
+[dir="rtl"] .pe-2 { padding-left: .5rem !important; padding-right: 0 !important; }
+[dir="rtl"] .pe-3 { padding-left: 1rem !important; padding-right: 0 !important; }
+[dir="rtl"] .pe-4 { padding-left: 1.5rem !important; padding-right: 0 !important; }
+[dir="rtl"] .pe-5 { padding-left: 3rem !important; padding-right: 0 !important; }
+
+/* Invert icons that point to a direction */
+[dir="rtl"] .bi-chevron-right::before,
+[dir="rtl"] .bi-arrow-right::before,
+[dir="rtl"] .bi-chevron-left::before,
+[dir="rtl"] .bi-arrow-left::before,
+[dir="rtl"] .bi-arrow-left-circle::before,
+[dir="rtl"] .bi-arrow-right-circle::before,
+[dir="rtl"] .bi-send::before {
+    display: inline-block;
+    transform: scaleX(-1);
+}
+
+/* Offcanvas Adjustment - Since we use Bootstrap 5's .offcanvas-end, we need to flip its behavior */
+[dir="rtl"] .offcanvas-end {
+    right: auto !important;
+    left: 0 !important;
+    transform: translateX(-100%) !important;
+}
+
+[dir="rtl"] .offcanvas-end.show {
+    transform: translateX(0) !important;
+}
+
+[dir="rtl"] .offcanvas-header .btn-close {
+    margin-right: auto !important;
+    margin-left: initial !important;
+}
+
+[dir="rtl"] .btn-close {
+    background-position: left .75rem center !important;
+}
+
+/* Float Adjustments */
+[dir="rtl"] .float-start { float: right !important; }
+[dir="rtl"] .float-end { float: left !important; }
+
+/* Text Align Adjustments */
+[dir="rtl"] .text-start { text-align: right !important; }
+[dir="rtl"] .text-end { text-align: left !important; }
+
+@media (min-width: 992px) {
+    [dir="rtl"] .text-lg-start { text-align: right !important; }
+    [dir="rtl"] .text-lg-end { text-align: left !important; }
+}
+
+/* Borders */
+[dir="rtl"] .border-start {
+    border-right: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color) !important;
+    border-left: 0 !important;
+}
+
+[dir="rtl"] .border-end {
+    border-left: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color) !important;
+    border-right: 0 !important;
+}
+
+/* Rounded corners */
+[dir="rtl"] .rounded-start {
+    border-bottom-right-radius: var(--bs-border-radius) !important;
+    border-top-right-radius: var(--bs-border-radius) !important;
+    border-bottom-left-radius: 0 !important;
+    border-top-left-radius: 0 !important;
+}
+
+[dir="rtl"] .rounded-end {
+    border-bottom-left-radius: var(--bs-border-radius) !important;
+    border-top-left-radius: var(--bs-border-radius) !important;
+    border-bottom-right-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+}
+
+/* Theme Toggle */
+.rtl-toggle {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: transparent;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    color: var(--text-main);
+}
+
+.rtl-toggle:hover {
+    background: rgba(var(--accent-rgb), 0.1) !important;
+    color: var(--accent) !important;
+}
+
+[dir="rtl"] .protocol-item {
+    border-right: 4px solid var(--accent) !important;
+    border-left: 0 !important;
+    padding-right: 24px !important;
+    padding-left: 0 !important;
+}
+
+[dir="rtl"] .protocol-item:hover {
+    padding-right: 32px !important;
+}
+
+[dir="rtl"] .audit-terminal {
+    border-right: 3px solid var(--accent);
+    border-left: 0;
+}
+
+[dir="rtl"] .mission-hud {
+    text-align: right;
+}
+
+[dir="rtl"] .mission-hud .hud-top {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .mission-hud .hud-id {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+[dir="rtl"] .mission-gallery-grid {
+    direction: ltr; /* Keeping grid flow, but internal content RTL */
+}
+
+[dir="rtl"] .mission-card .mission-hud {
+    direction: rtl;
+}
+
+[dir="rtl"] .btn-tactical-cta {
+    padding-right: 32px !important;
+    padding-left: 32px !important;
+}
+
+[dir="rtl"] .hud-main-display {
+    transform: scaleX(-1); /* Invert radar etc if needed, or keep same */
+}
+
+[dir="rtl"] .hud-terminal {
+    text-align: right;
+}
+
+[dir="rtl"] .hud-sparkline {
+    transform: scaleX(-1);
+}
+
+/* Bio Stats */
+[dir="rtl"] .bio-stat-node {
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    border-right: 0;
+    padding-left: 30px;
+    padding-right: 0;
+}
+
+[dir="rtl"] .bio-stat-node:last-child {
+    border-left: 0;
+}
+
+/* Audit Nodes */
+[dir="rtl"] .audit-node-v3 {
+    border-right: 4px solid var(--accent) !important;
+    border-left: 0 !important;
+}
+
+/* Sticky Socials or Top buttons */
+[dir="rtl"] .back-to-top {
+    right: auto !important;
+    left: 2rem !important;
+}
+
+/* Form Groups */
+[dir="rtl"] .input-group > :not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+    margin-right: calc(var(--bs-border-width) * -1);
+    margin-left: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-top-left-radius: var(--bs-border-radius);
+    border-bottom-left-radius: var(--bs-border-radius);
+}
+
+[dir="rtl"] .input-group > :not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating) {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: var(--bs-border-radius);
+    border-bottom-right-radius: var(--bs-border-radius);
+}

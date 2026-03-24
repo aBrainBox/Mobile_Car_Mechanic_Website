@@ -1,10 +1,39 @@
 document.addEventListener('DOMContentLoaded', () => {
     initTheme();
+    initRTL();
     initNavbar();
     initScrollReveal();
     initBackToTop();
     initCursorBlob();
 });
+
+/* --- RTL Support --- */
+function initRTL() {
+    const rtlBtns = document.querySelectorAll('.rtl-toggle');
+    const storedRTL = localStorage.getItem('rtl') === 'true';
+    
+    if (storedRTL) {
+        document.documentElement.setAttribute('dir', 'rtl');
+        document.documentElement.lang = 'ar';
+    }
+
+    rtlBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+            const target = !isRTL;
+            
+            if (target) {
+                document.documentElement.setAttribute('dir', 'rtl');
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.removeAttribute('dir');
+                document.documentElement.lang = 'en';
+            }
+            
+            localStorage.setItem('rtl', target);
+        });
+    });
+}
 
 /* --- Theme Persistence --- */
 function initTheme() {
