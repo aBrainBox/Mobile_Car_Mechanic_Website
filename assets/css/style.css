@@ -2,10 +2,10 @@
 
 :root {
     /* Brand Colors - Performance Palette */
-    --primary: #0A0A0B;      /* Deep Midnight */
+    --primary: #FF0000;      /* Pure Red */
     --secondary: #A1A1AA;    /* Industrial Silver */
-    --accent: #FE2C55;       /* Radiant Crimson */
-    --accent-rgb: 254, 44, 85; 
+    --accent: #FF0000;       /* Pure Red */
+    --accent-rgb: 255, 0, 0;
     
     /* Spacing */
     --spacing-base: 8px;
@@ -24,7 +24,7 @@
     --nav-bg: rgba(255, 255, 255, 0.95);
     
     /* Branding Helpers */
-    --accent-glow: rgba(254, 44, 85, 0.4);
+    --accent-glow: rgba(255, 0, 0, 0.4);
 }
 
 [data-theme="dark"] {
@@ -32,7 +32,7 @@
     --card-bg: #141416;
     --text-main: #FFFFFF;
     --text-muted: #E2E8F0;
-    --border-color: rgba(255,255,255,0.08);
+    --border-color: rgba(255,255,255,0.14);
     --nav-bg: rgba(10, 10, 11, 0.8);
 }
 
@@ -83,7 +83,7 @@
 
 [data-theme="dark"] .glass-card {
     background: rgba(20, 20, 22, 0.7);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .brand-icon {
@@ -127,7 +127,7 @@
 }
 
 [data-theme="dark"] .navbar-toggler {
-    border-color: rgba(255, 255, 255, 0.1) !important;
+    border-color: rgba(255, 255, 255, 0.18) !important;
 }
 
 /* Global Reset & Body */
@@ -398,7 +398,7 @@ footer .nav-link:hover {
 .btn-accent {
     background: var(--accent);
     color: #FFF !important;
-    box-shadow: 0 10px 20px rgba(254, 44, 85, 0.2);
+    box-shadow: 0 10px 20px rgba(255, 0, 0, 0.2);
 }
 
 .btn-primary {
@@ -421,6 +421,7 @@ footer .nav-link:hover {
 
 [data-theme="dark"] .btn-outline-dark {
     color: #FFF !important;
+    border-color: rgba(255, 255, 255, 0.28) !important;
 }
 
 /* Header login button: dark mode hover highlight */
@@ -452,8 +453,8 @@ footer .nav-link:hover {
 
 .btn-accent:hover {
     transform: translateY(-4px) scale(1.02);
-    box-shadow: 0 15px 30px rgba(254, 44, 85, 0.4);
-    background-color: #e0244a !important; /* Slightly deeper performance red */
+    box-shadow: 0 15px 30px rgba(255, 0, 0, 0.4);
+    background-color: #FF0000 !important;
     color: #FFF !important;
     border: none;
 }
@@ -492,7 +493,7 @@ footer .nav-link:hover {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background: radial-gradient(circle at 70% 30%, rgba(254, 44, 85, 0.1), transparent);
+    background: radial-gradient(circle at 70% 30%, rgba(255, 0, 0, 0.1), transparent);
     padding-top: 100px;
 }
 
@@ -505,6 +506,85 @@ footer .nav-link:hover {
 .hero-accent-text {
     -webkit-text-stroke: 1px var(--accent);
     color: transparent;
+}
+
+.inner-page-hero-panel {
+    position: relative;
+    isolation: isolate;
+    overflow: visible;
+    padding: clamp(2.5rem, 4vw, 4rem);
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.inner-page-hero-panel::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    background:
+        radial-gradient(circle at 50% 0%, rgba(var(--accent-rgb), 0.12) 0%, transparent 52%),
+        linear-gradient(180deg, rgba(var(--accent-rgb), 0.05) 0%, rgba(255, 255, 255, 0) 70%),
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 36px 36px;
+    opacity: 0.3;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.inner-page-hero-panel::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(var(--accent-rgb), 0.45), transparent);
+}
+
+.inner-page-hero-panel > * {
+    position: relative;
+    z-index: 1;
+}
+
+[data-theme="dark"] .inner-page-hero-panel {
+    background: transparent;
+    box-shadow: none;
+}
+
+[data-theme="dark"] .inner-page-hero-panel::before {
+    background:
+        radial-gradient(circle at 50% 0%, rgba(var(--accent-rgb), 0.16) 0%, transparent 50%),
+        linear-gradient(180deg, rgba(255, 0, 0, 0.08) 0%, rgba(20, 20, 22, 0) 72%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0)),
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: auto, auto, auto, 36px 36px, 36px 36px;
+    opacity: 1;
+}
+
+.hero-single-grid::before {
+    background:
+        radial-gradient(circle at 50% 0%, rgba(var(--accent-rgb), 0.12) 0%, transparent 52%),
+        linear-gradient(180deg, rgba(var(--accent-rgb), 0.05) 0%, rgba(255, 255, 255, 0) 70%);
+    background-size: auto, auto;
+    opacity: 1;
+}
+
+[data-theme="dark"] .hero-single-grid::before {
+    background:
+        radial-gradient(circle at 50% 0%, rgba(var(--accent-rgb), 0.16) 0%, transparent 50%),
+        linear-gradient(180deg, rgba(255, 0, 0, 0.08) 0%, rgba(20, 20, 22, 0) 72%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0));
+    background-size: auto, auto, auto;
+    opacity: 1;
 }
 
 /* --- Interactive Elements --- */
@@ -619,14 +699,14 @@ footer .nav-link:hover {
     font-weight: 800;
     position: relative;
     z-index: 2;
-    box-shadow: 0 0 0 0 rgba(254, 44, 85, 0.4);
+    box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.4);
     animation: hub-pulse 2.5s infinite cubic-bezier(0.66, 0, 0, 1);
 }
 
 @keyframes hub-pulse {
-    0% { box-shadow: 0 0 0 0 rgba(254, 44, 85, 0.7); }
-    70% { box-shadow: 0 0 0 20px rgba(254, 44, 85, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(254, 44, 85, 0); }
+0% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
+70% { box-shadow: 0 0 0 20px rgba(255, 0, 0, 0); }
+100% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
 }
 
 @media (max-width: 767px) {
@@ -813,7 +893,7 @@ footer .d-flex.gap-3 a:hover {
     font-size: 3rem;
     color: var(--accent);
     margin-bottom: 32px;
-    background: rgba(254, 44, 85, 0.1);
+    background: rgba(255, 0, 0, 0.1);
     width: 80px;
     height: 80px;
     display: flex;

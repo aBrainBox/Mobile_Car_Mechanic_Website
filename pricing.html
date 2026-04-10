@@ -44,7 +44,7 @@
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
                 <div class="d-flex align-items-center gap-2 gap-lg-3">
-                    <div class="rtl-toggle" title="Switch RTL/LTR"><i class="bi bi-translate h4 mb-0"></i></div>
+                    <div class="rtl-toggle" title="Switch RTL/LTR"><i class="bi bi-arrow-left-right fs-5 mb-0"></i></div>
                     <a href="dashboard.html" class="nav-link p-0 d-flex align-items-center" title="Dashboard"><i class="bi bi-speedometer2 h4 mb-0"></i></a>
                     <div class="theme-toggle"><i class="bi bi-moon-stars-fill"></i></div>
                     <a href="login.html" class="btn btn-outline-dark px-4 py-2 d-none d-sm-inline-block">Login</a>
@@ -85,7 +85,7 @@
             <div class="mt-auto pt-4 border-top">
                 <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
                     <div class="rtl-toggle btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
-                        <i class="bi bi-translate fs-5"></i>
+                        <i class="bi bi-arrow-left-right fs-5"></i>
                     </div>
                     <a href="dashboard.html" class="btn bg-light border border-secondary border-opacity-10 rounded-4 flex-grow-1 py-3 d-flex align-items-center justify-content-center shadow-sm">
                         <i class="bi bi-speedometer2 fs-5"></i>
@@ -104,7 +104,7 @@
 
     <!-- Pricing Header -->
     <section class="pt-120 pb-64">
-        <div class="container text-center">
+        <div class="container text-center inner-page-hero-panel hero-single-grid">
             <h1 class="display-3 fw-800 reveal-up active">Transparent <span class="text-accent">Pricing</span></h1>
             <p class="body-large text-muted reveal-up delay-1 active mx-auto" style="max-width: 600px;">No hidden fees. No surprise surcharges. Just pure professional maintenance value delivered to your door.</p>
         </div>
@@ -175,17 +175,29 @@
     <section class="py-64 bg-color">
         <div class="container">
             <h2 class="h1 fw-bold text-center mb-48">Common <span class="text-accent">Questions</span></h2>
-            <div class="row g-4 text-center text-md-start justify-content-center">
-                <div class="col-12">
-                    <div class="bg-card faq-card-interactive p-48 rounded-40 border border-secondary border-opacity-25 reveal-up">
-                        <h4 class="fw-bold mb-3">Do you handle emergencies?</h4>
-                        <p class="text-muted mb-0">Yes, we provide 24/7 roadside assistance within a 30-mile radius. Call our priority line for immediate dispatch.</p>
+            <div class="accordion reveal-up" id="pricingFaqAccordion">
+                <div class="accordion-item bg-card rounded-40 border border-secondary border-opacity-25 overflow-hidden mb-4">
+                    <h3 class="accordion-header" id="pricingFaqHeadingOne">
+                        <button class="accordion-button bg-transparent text-main fw-bold fs-3 px-4 px-md-5 py-4 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#pricingFaqCollapseOne" aria-expanded="true" aria-controls="pricingFaqCollapseOne">
+                            Do you handle emergencies?
+                        </button>
+                    </h3>
+                    <div id="pricingFaqCollapseOne" class="accordion-collapse collapse show" aria-labelledby="pricingFaqHeadingOne" data-bs-parent="#pricingFaqAccordion">
+                        <div class="accordion-body text-muted px-4 px-md-5 pb-4 pt-0 fs-4">
+                            Yes, we provide 24/7 roadside assistance within a 30-mile radius. Call our priority line for immediate dispatch.
+                        </div>
                     </div>
                 </div>
-                <div class="col-12">
-                    <div class="bg-card faq-card-interactive p-48 rounded-40 border border-secondary border-opacity-25 reveal-up delay-1">
-                        <h4 class="fw-bold mb-3">What about parts?</h4>
-                        <p class="text-muted mb-0">We use only high-performance, manufacturer-approved parts. All parts installed by us come with a minimum 6-month warranty.</p>
+                <div class="accordion-item bg-card rounded-40 border border-secondary border-opacity-25 overflow-hidden reveal-up delay-1">
+                    <h3 class="accordion-header" id="pricingFaqHeadingTwo">
+                        <button class="accordion-button collapsed bg-transparent text-main fw-bold fs-3 px-4 px-md-5 py-4 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#pricingFaqCollapseTwo" aria-expanded="false" aria-controls="pricingFaqCollapseTwo">
+                            What about parts?
+                        </button>
+                    </h3>
+                    <div id="pricingFaqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="pricingFaqHeadingTwo" data-bs-parent="#pricingFaqAccordion">
+                        <div class="accordion-body text-muted px-4 px-md-5 pb-4 pt-0 fs-4">
+                            We use only high-performance, manufacturer-approved parts. All parts installed by us come with a minimum 6-month warranty.
+                        </div>
                     </div>
                 </div>
             </div>
