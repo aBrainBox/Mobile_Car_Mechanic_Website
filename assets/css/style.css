@@ -2879,6 +2879,27 @@ body[data-theme="dark"] .booking-page input[type="date"]::-webkit-calendar-picke
     color: var(--text-main) !important;
 }
 
+.offcanvas .border-top > .d-flex.align-items-center.justify-content-center {
+    align-items: stretch !important;
+}
+
+.offcanvas .border-top > .d-flex.align-items-center.justify-content-center > .btn,
+.offcanvas .border-top > .d-flex.align-items-center.justify-content-center > a.btn {
+    flex: 1 1 0;
+    min-height: 62px;
+    padding: 0.75rem 1rem !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.offcanvas .border-top > .d-flex.align-items-center.justify-content-center > .rtl-toggle,
+.offcanvas .border-top > .d-flex.align-items-center.justify-content-center > .theme-toggle {
+    width: auto;
+    height: auto;
+    border-radius: 1rem !important;
+}
+
 /* Reduce the empty gap before the first inner-page section under the fixed navbar.
    Home 1 and Home 2 keep their dedicated hero spacing. */
 .offcanvas + section:not(.kinetic-hero):not(.hero-v2) {
