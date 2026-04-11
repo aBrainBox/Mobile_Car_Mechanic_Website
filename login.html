@@ -18,7 +18,8 @@
 
     <!-- Floating Top Access -->
     <div class="position-fixed top-0 end-0 p-4 z-3">
-        <div class="d-flex align-items-center gap-3 bg-card backdrop-blur rounded-pill p-3 border border-secondary border-opacity-10 shadow-sm">
+        <div class="auth-top-controls d-flex align-items-center gap-2">
+            <div class="rtl-toggle m-0 border-0" title="Switch RTL/LTR"><i class="bi bi-arrow-left-right fs-5 mb-0"></i></div>
             <div class="theme-toggle m-0 border-0"><i class="bi bi-moon-stars-fill"></i></div>
         </div>
     </div>
@@ -41,13 +42,18 @@
                 </div>
                 <div class="mb-5">
                     <label class="form-label text-main small opacity-75 fw-bold ms-3 mb-2">PASSWORD</label>
-                    <input type="password" class="form-control rounded-pill bg-card border border-secondary border-opacity-10 text-main p-3 px-4 shadow-none" placeholder="••••••••" required>
-                    <div class="mt-2 text-start ms-3">
+                    <div class="auth-password-wrap position-relative">
+                        <input id="loginPassword" type="password" class="form-control rounded-pill bg-card border border-secondary border-opacity-10 text-main p-3 px-4 pe-5 shadow-none" placeholder="••••••••" required>
+                        <button type="button" class="password-toggle" aria-label="Show password" aria-controls="loginPassword">
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+                    <div class="mt-2 text-end">
                         <a href="#" class="text-accent small fw-bold text-decoration-none border-bottom border-accent border-opacity-25 pb-1">Forgot Password?</a>
                     </div>
                 </div>
 
-                <button type="submit" class="btn btn-accent w-100 py-3 rounded-pill fw-bold shadow-lg shadow-accent-25 mb-4 mt-2">INITIALIZE SESSION</button>
+                <button type="submit" class="btn btn-accent w-100 py-3 rounded-pill fw-bold shadow-lg shadow-accent-25 mb-4 mt-2">LOGIN</button>
             </form>
 
             <div class="text-center mb-4">
@@ -55,7 +61,7 @@
                 <div class="d-flex justify-content-center gap-3 mt-3">
                     <a href="#" class="btn-social-tactical"><i class="bi bi-google"></i></a>
                     <a href="#" class="btn-social-tactical"><i class="bi bi-facebook"></i></a>
-                    <a href="#" class="btn-social-tactical"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="btn-social-tactical"><i class="bi bi-apple"></i></a>
                 </div>
             </div>
 

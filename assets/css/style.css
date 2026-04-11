@@ -1301,8 +1301,43 @@ footer .d-flex.gap-3 a:hover {
 }
 
 /* Auth links + signup checkbox clarity */
+.auth-page .auth-top-controls {
+    padding: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+}
+
+.auth-page .auth-top-controls .rtl-toggle,
+.auth-page .auth-top-controls .theme-toggle {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--text-main);
+    transition: all 0.3s ease;
+}
+
+.auth-page .auth-top-controls .theme-toggle:hover,
+.auth-page .auth-top-controls .theme-toggle:focus-visible {
+    color: var(--accent) !important;
+    background: rgba(var(--accent-rgb), 0.12);
+    box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.18);
+    transform: translateY(-1px);
+}
+
 .auth-page .auth-card a.text-accent {
     transition: color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.auth-page .auth-card a.text-accent {
+    text-decoration: none !important;
+    border-bottom: 0 !important;
 }
 
 .auth-page .auth-card a.text-accent:hover,
@@ -1330,6 +1365,29 @@ footer .d-flex.gap-3 a:hover {
 .auth-page .auth-card .form-check-input:checked {
     background-color: var(--accent) !important;
     border-color: var(--accent) !important;
+}
+
+.auth-password-wrap .form-control {
+    padding-right: 3.5rem !important;
+}
+
+.auth-password-wrap .password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 1.1rem;
+    transform: translateY(-50%);
+    border: 0;
+    background: transparent;
+    color: var(--text-muted);
+    padding: 0;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.auth-password-wrap .password-toggle:hover,
+.auth-password-wrap .password-toggle:focus-visible {
+    color: var(--accent);
+    outline: none;
 }
 
 /* 6.0b Mobile/Tablet Auth Card Overflow Guard (Login/Register) */
@@ -1603,6 +1661,24 @@ img {
     position: absolute;
     inset: 0;
     background: linear-gradient(to right, rgba(10,10,11,0.9), transparent);
+}
+
+.showcase-v2 .btn-outline-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid rgba(255, 255, 255, 0.7) !important;
+    background: rgba(255, 255, 255, 0.04);
+    color: #FFFFFF !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.showcase-v2 .btn-outline-light:hover,
+.showcase-v2 .btn-outline-light:focus-visible {
+    background: var(--accent);
+    border-color: var(--accent) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 12px 28px rgba(var(--accent-rgb), 0.35);
 }
 
 @media (max-width: 991px) {
@@ -2408,6 +2484,18 @@ body[data-theme="dark"] .booking-page input[type="date"]::-webkit-calendar-picke
     .bento-card img {
         margin-bottom: 24px;
     }
+
+    .audit-record-card {
+        text-align: center !important;
+    }
+
+    .audit-record-card .d-flex {
+        flex-direction: row;
+        align-items: center !important;
+        justify-content: center;
+        text-align: center;
+        gap: 16px;
+    }
     
     .display-1 { font-size: 3.5rem !important; }
     .display-2 { font-size: 3rem !important; }
@@ -2600,6 +2688,24 @@ body[data-theme="dark"] .booking-page input[type="date"]::-webkit-calendar-picke
     z-index: 2;
 }
 
+.hero-v2 .btn-outline-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid rgba(255, 255, 255, 0.7) !important;
+    background: rgba(255, 255, 255, 0.04);
+    color: #FFFFFF !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.hero-v2 .btn-outline-light:hover,
+.hero-v2 .btn-outline-light:focus-visible {
+    background: var(--accent);
+    border-color: var(--accent) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 12px 28px rgba(var(--accent-rgb), 0.35);
+}
+
 @keyframes slow-zoom {
     from { transform: scale(1); }
     to { transform: scale(1.1); }
@@ -2771,6 +2877,41 @@ body[data-theme="dark"] .booking-page input[type="date"]::-webkit-calendar-picke
     background-color: var(--bg-color) !important;
     border-color: var(--border-color) !important;
     color: var(--text-main) !important;
+}
+
+/* Reduce the empty gap before the first inner-page section under the fixed navbar.
+   Home 1 and Home 2 keep their dedicated hero spacing. */
+.offcanvas + section:not(.kinetic-hero):not(.hero-v2) {
+    padding-top: 88px !important;
+}
+
+.offcanvas + main {
+    padding-top: 88px !important;
+}
+
+.offcanvas + section.page-hero-tight,
+section.page-hero-tight {
+    padding-top: 0 !important;
+    padding-bottom: 24px !important;
+}
+
+.offcanvas + main.page-hero-main-tight,
+main.page-hero-main-tight {
+    padding-top: 0 !important;
+}
+
+.page-hero-tight .inner-page-hero-panel,
+.page-hero-main-tight .inner-page-hero-panel {
+    padding-top: calc(clamp(2.5rem, 4vw, 4rem) + 72px);
+}
+
+.page-hero-tight .inner-page-hero-panel {
+    padding-top: 40px !important;
+}
+
+.page-hero-tight .inner-page-hero-panel.hero-panel-offset-compact {
+    padding-top: 24px !important;
+    padding-bottom: 24px !important;
 }
 
 /* --- Responsive CTA Buttons (Gallery) --- */

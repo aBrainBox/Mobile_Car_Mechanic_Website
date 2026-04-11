@@ -2,6 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initTheme();
     initRTL();
     initNavbar();
+    initPasswordToggles();
     initScrollReveal();
     initBackToTop();
     initCursorBlob();
@@ -84,6 +85,25 @@ function initNavbar() {
             });
         });
     }
+}
+
+function initPasswordToggles() {
+    const toggleButtons = document.querySelectorAll('.password-toggle');
+    if (toggleButtons.length === 0) return;
+
+    toggleButtons.forEach(button => {
+        const targetId = button.getAttribute('aria-controls');
+        const input = targetId ? document.getElementById(targetId) : button.parentElement?.querySelector('input');
+        const icon = button.querySelector('i');
+        if (!input || !icon) return;
+
+        button.addEventListener('click', () => {
+            const isHidden = input.type === 'password';
+            input.type = isHidden ? 'text' : 'password';
+            icon.className = isHidden ? 'bi bi-eye-slash' : 'bi bi-eye';
+            button.setAttribute('aria-label', isHidden ? 'Hide password' : 'Show password');
+        });
+    });
 }
 
 /* --- Dynamic Cursor Blob --- */
