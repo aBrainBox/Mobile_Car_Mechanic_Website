@@ -46,6 +46,54 @@
                 display: block;
                 padding: 0 12px 12px 12px;
             }
+            .dashboard-mobile-nav .container-fluid {
+                position: relative;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                min-height: 40px;
+                padding-left: 52px;
+                padding-right: 96px;
+            }
+            .dashboard-mobile-toggle {
+                position: absolute;
+                left: 8px;
+                top: 50%;
+                transform: translateY(-50%);
+                flex: 0 0 auto;
+            }
+            .dashboard-mobile-actions {
+                position: absolute;
+                right: 8px;
+                top: 50%;
+                transform: translateY(-50%);
+                flex: 0 0 auto;
+            }
+            .dashboard-mobile-brand {
+                flex: 0 1 auto;
+                min-width: 0;
+                justify-content: center;
+                gap: 8px;
+            }
+            .dashboard-mobile-brand span {
+                white-space: nowrap;
+                font-size: clamp(0.9rem, 1.4vw + 0.7rem, 1.05rem);
+            }
+            .dashboard-mobile-actions {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+            }
+            .dashboard-mobile-actions .rtl-toggle,
+            .dashboard-mobile-actions .theme-toggle {
+                width: 40px;
+                height: 40px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                padding: 0;
+                border-radius: 50%;
+            }
             .dashboard-sidebar {
                 display: none;
             }
@@ -159,17 +207,20 @@
 
     <div class="dashboard-grid">
         <!-- Dashboard Mobile Navbar -->
-        <nav class="navbar navbar-expand-xl d-xl-none position-fixed top-0 start-0 w-100 z-3 bg-transparent border-0 p-3">
-            <div class="container-fluid position-relative d-flex justify-content-center">
-                <button class="btn border-0 shadow-none text-main p-2 position-absolute start-0 ms-3" type="button" data-bs-toggle="offcanvas"
+        <nav class="dashboard-mobile-nav navbar navbar-expand-xl d-xl-none position-fixed top-0 start-0 w-100 z-3 bg-transparent border-0 p-3">
+            <div class="container-fluid">
+                <button class="btn border-0 shadow-none text-main p-2 dashboard-mobile-toggle" type="button" data-bs-toggle="offcanvas"
                     data-bs-target="#dashboardSidebar">
                     <i class="bi bi-list fs-3"></i>
                 </button>
-                <a class="navbar-brand m-0" href="index.html">
+                <a class="navbar-brand dashboard-mobile-brand m-0" href="index.html">
                     <i class="bi bi-gear-wide-connected brand-icon"></i>
                     <span class="fw-800">CAR <span class="text-accent">COMMAND</span></span>
                 </a>
-                <div class="d-flex align-items-center gap-2 position-absolute end-0 me-3">
+                <div class="dashboard-mobile-actions">
+                    <div class="rtl-toggle btn btn-outline-secondary border-opacity-10">
+                        <i class="bi bi-arrow-left-right"></i>
+                    </div>
                     <div class="theme-toggle btn btn-outline-secondary border-opacity-10 p-2 rounded-circle">
                         <i class="bi bi-moon-stars-fill"></i>
                     </div>
